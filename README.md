@@ -9,15 +9,15 @@ Copia personal tipo *shadow* (no es un fork de GitHub) de las listas IPTV de [`l
 
 ## URLs para mi TV (rama `personal`)
 
-> Reemplaza `<TU_USUARIO>/<TU_REPO>` por tu usuario y el nombre de este repo.
+> Reemplaza `robert-flo/yoru` por tu usuario y el nombre de este repo.
 
 **Lista recomendada (curada):**
-- Playlist (M3U): `https://raw.githubusercontent.com/<TU_USUARIO>/<TU_REPO>/personal/curated.m3u8`
-- Guía EPG: `https://raw.githubusercontent.com/<TU_USUARIO>/<TU_REPO>/personal/curated_epg.xml.gz`
+- Playlist (M3U): `https://raw.githubusercontent.com/robert-flo/yoru/personal/curated.m3u8`
+- Guía EPG: `https://raw.githubusercontent.com/robert-flo/yoru/personal/curated_epg.xml.gz`
 
 **Lista más grande:**
-- Playlist (M3U): `https://raw.githubusercontent.com/<TU_USUARIO>/<TU_REPO>/personal/curated_no_epg.m3u8`
-- Guía EPG: `https://raw.githubusercontent.com/<TU_USUARIO>/<TU_REPO>/personal/curated_no_epg_epg.xml.gz`
+- Playlist (M3U): `https://raw.githubusercontent.com/robert-flo/yoru/personal/curated_no_epg.m3u8`
+- Guía EPG: `https://raw.githubusercontent.com/robert-flo/yoru/personal/curated_no_epg_epg.xml.gz`
 
 ## Cómo usarla en una Smart TV (app IPTV Player)
 
