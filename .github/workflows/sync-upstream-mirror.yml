@@ -1,0 +1,59 @@
+name: Mirror upstream
+
+on:
+  schedule:
+    # Every 6 hours. Upstream refreshes EPG around 07:30 UTC daily.
+    - cron: "15 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mirror-upstream
+  cancel-in-progress: false
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Mirror upstream into branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          base="https://raw.githubusercontent.com/linuxmobile/yoru/main"
+          files=(curated.m3u8 curated_epg.xml curated_epg.xml.gz curated_no_epg.m3u8 curated_no_epg_epg.xml curated_no_epg_epg.xml.gz)
+
+          workdir=$(mktemp -d)
+          for f in "${files[@]}"; do
+            echo "Downloading $f"
+            curl -fsSL "$base/$f" -o "$workdir/$f"
+          done
+
+          # Build/update the 'upstream' branch as a clean mirror (data files only).
+          if git ls-remote --exit-code --heads origin upstream >/dev/null 2>&1; then
+            git fetch origin upstream
+            git checkout -B upstream origin/upstream
+            # keep branch content as data-only mirror
+            find . -maxdepth 1 -mindepth 1 ! -name '.git' -exec rm -rf {} +
+          else
+            git checkout --orphan upstream
+            git rm -rf . >/dev/null 2>&1 || true
+            find . -maxdepth 1 -mindepth 1 ! -name '.git' -exec rm -rf {} +
+          fi
+
+          cp "$workdir"/* .
+          git add "${files[@]}"
+          if git diff --cached --quiet; then
+            echo "No changes"
+            exit 0
+          fi
+          git commit -m "mirror upstream $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          git push -u origin upstream

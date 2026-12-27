@@ -1,0 +1,53 @@
+name: Refresh EPG
+
+on:
+  schedule:
+    # Same schedule as upstream (daily 07:30 UTC).
+    - cron: "30 7 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: epg-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          ref: personal
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Apply personal filters (optional)
+        run: |
+          if [ -f scripts/apply-filters.sh ]; then
+            echo "Running personal filters..."
+            bash scripts/apply-filters.sh
+          else
+            echo "No scripts/apply-filters.sh found; keeping playlists as-is."
+          fi
+
+      - name: Rebuild XMLTV
+        run: python3 .github/scripts/build_epg_from_m3u.py --out-dir . --workers 6 --timeout 120
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add curated.m3u8 curated_epg.xml curated_epg.xml.gz curated_no_epg.m3u8 curated_no_epg_epg.xml curated_no_epg_epg.xml.gz
+          if git diff --cached --quiet; then
+            echo "No EPG changes"
+            exit 0
+          fi
+          git commit -m "refresh EPG $(date -u +%Y-%m-%d)"
+          git push origin HEAD:personal
