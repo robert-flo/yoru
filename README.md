@@ -23,7 +23,7 @@ Copia personal tipo *shadow* (no es un fork de GitHub) de las listas IPTV de [`l
 
 - **Sin adultos** (4.266 canales): `https://raw.githubusercontent.com/robert-flo/yoru/personal/my_sin_adultos.m3u8`
   + EPG: `https://raw.githubusercontent.com/robert-flo/yoru/personal/my_sin_adultos_epg.xml.gz`
-- **Solo adultos** (18 canales): `https://raw.githubusercontent.com/robert-flo/yoru/personal/my_solo_adultos.m3u8`
+- **Solo adultos** (16 canales): `https://raw.githubusercontent.com/robert-flo/yoru/personal/my_solo_adultos.m3u8`
   + EPG: `https://raw.githubusercontent.com/robert-flo/yoru/personal/my_solo_adultos_epg.xml.gz`
 - **Deportes** (333 canales): `https://raw.githubusercontent.com/robert-flo/yoru/personal/my_deportes.m3u8`
   + EPG: `https://raw.githubusercontent.com/robert-flo/yoru/personal/my_deportes_epg.xml.gz`

@@ -19,10 +19,6 @@ http://88.212.7.11/live/test_eroxxx_hd_hevc/playlist.m3u8
 https://5f22d76e220e1.streamlock.net/canale9/canale9/playlist.m3u8
 #EXTINF:-1 tvg-id="Reality.Kings.TV.cz" tvg-name="Reality Kings TV" tvg-logo="https://www.goiptv.top/upload/REALITY-KINGS-TV-LOGO.png" group-title="General",Reality Kings TV
 http://88.212.7.11/live/test_realitykings_sd_hevc/playlist.m3u8
-#EXTINF:-1 tvg-id="dummy-15734" tvg-name="ADULT: FAP TV 4 ᴿᴬᵂ" tvg-logo="https://i.imgur.com/jZ7g58e.png" group-title="General",ADULT: FAP TV 4 ᴿᴬᵂ
-https://edge.enhdtv.com/faptv/index.m3u8
-#EXTINF:-1 tvg-id="dummy-15722" tvg-name="ADULT: LATINA TV ᴿᴬᵂ" tvg-logo="https://i0.wp.com/latinamedios.com/wp-content/uploads/2023/03/LOGO-LATINA-TV-H-500.png?w=500&ssl=1" group-title="General",ADULT: LATINA TV ᴿᴬᵂ
-https://streamtv.latinamedios.com:3413/live/latinatvlive.m3u8
 #EXTINF:-1 tvg-id="Music.Box.Sexy.cz" tvg-name="Music Box Sexy" tvg-logo="https://musicboxsexy.com/music_box_sexy_logo.png" group-title="Music",Music Box Sexy
 http://88.212.15.50/live/mb_sexy/index.m3u8
 #EXTINF:-1 tvg-id="Brazzers.TV.Europe.cz" tvg-name="Brazzers TV Europe" tvg-logo="https://www.sms.cz/kategorie/televize/bmp/loga/velka/brazzers.png" group-title="General",Brazzers TV Europe
