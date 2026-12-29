@@ -1,0 +1,28 @@
+{
+  "public_base": "https://raw.githubusercontent.com/robert-flo/yoru/personal",
+  "lists": [],
+
+  "_examples": [
+    {
+      "name": "my_sin_in_br",
+      "base": "curated",
+      "exclude_countries": ["in", "br"]
+    },
+    {
+      "name": "my_deportes",
+      "base": "curated",
+      "match": "any",
+      "include_groups": ["Sports"],
+      "include_name_regex": [
+        "espn", "dazn", "fox sports", "tudn", "\\btyc\\b", "directv sports",
+        "dsports", "bein", "sky sports", "eurosport", "gol ?tv", "gol play",
+        "tnt sports", "movistar deportes", "laliga", "la liga",
+        "premier league", "champions league", "\\bnba\\b", "\\bnfl\\b",
+        "\\bmlb\\b", "\\bnhl\\b", "\\bufc\\b", "\\bwwe\\b", "formula 1",
+        "\\bf1\\b", "motogp", "win sports", "\\bcombate\\b", "futbol",
+        "fútbol", "deportes", "\\bdeporte\\b", "\\bsport\\b", "sports"
+      ],
+      "exclude_name_regex": ["motor ?trend", "motorvision", "adult swim"]
+    }
+  ]
+}

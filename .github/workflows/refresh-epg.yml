@@ -28,23 +28,28 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Apply personal filters (optional)
-        run: |
-          if [ -f scripts/apply-filters.sh ]; then
-            echo "Running personal filters..."
-            bash scripts/apply-filters.sh
-          else
-            echo "No scripts/apply-filters.sh found; keeping playlists as-is."
-          fi
-
       - name: Rebuild XMLTV
         run: python3 .github/scripts/build_epg_from_m3u.py --out-dir . --workers 6 --timeout 120
+
+      # Las listas base (curated*) son de solo lectura: aqui solo se generan
+      # ficheros nuevos (my_*) a partir de ellas y de su EPG ya reconstruido.
+      - name: Build derived lists
+        run: |
+          if [ -f scripts/apply-filters.sh ]; then
+            bash scripts/apply-filters.sh
+          fi
 
       - name: Commit changes
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add curated.m3u8 curated_epg.xml curated_epg.xml.gz curated_no_epg.m3u8 curated_no_epg_epg.xml curated_no_epg_epg.xml.gz
+          shopt -s nullglob
+          files=(
+            curated.m3u8 curated_epg.xml curated_epg.xml.gz
+            curated_no_epg.m3u8 curated_no_epg_epg.xml curated_no_epg_epg.xml.gz
+            my_*.m3u8 my_*_epg.xml my_*_epg.xml.gz
+          )
+          git add -- "${files[@]}"
           if git diff --cached --quiet; then
             echo "No EPG changes"
             exit 0

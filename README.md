@@ -19,6 +19,8 @@ Copia personal tipo *shadow* (no es un fork de GitHub) de las listas IPTV de [`l
 - Playlist (M3U): `https://raw.githubusercontent.com/robert-flo/yoru/personal/curated_no_epg.m3u8`
 - Guía EPG: `https://raw.githubusercontent.com/robert-flo/yoru/personal/curated_no_epg_epg.xml.gz`
 
+> Mis listas derivadas se publicarán aquí en cuanto acordemos cuáles queremos (aún no hay ninguna).
+
 ## Cómo usarla en una Smart TV (app IPTV Player)
 
 1. Abre tu app IPTV en la TV.
@@ -37,16 +39,30 @@ Copia personal tipo *shadow* (no es un fork de GitHub) de las listas IPTV de [`l
 ## Cómo se mantiene al día
 
 - `.github/workflows/sync-upstream-mirror.yml` (cada 6 h + manual): descarga los 6 archivos desde upstream y actualiza la rama `upstream` (espejo limpio). Si upstream no responde, falla el run pero no toca `personal`.
-- `.github/workflows/refresh-epg.yml` (diario 07:30 UTC + manual, sobre `personal`): ejecuta `scripts/apply-filters.sh` (tus filtros; por ahora no-op) y regenera el EPG con `.github/scripts/build_epg_from_m3u.py`, igual que upstream. Si no hay cambios, no hace commit.
+- `.github/workflows/refresh-epg.yml` (diario 07:30 UTC + manual, sobre `personal`): regenera el EPG con `.github/scripts/build_epg_from_m3u.py`, igual que upstream, y después ejecuta `scripts/apply-filters.sh`, que genera mis listas derivadas. Si no hay cambios, no hace commit.
+
+## Listas derivadas (mías)
+
+Las 4 listas base son **de solo lectura**: se reciben como vienen y no se filtran nunca. Mis listas se generan aparte, **siempre a partir de `curated.m3u8`**:
+
+- Definición: `scripts/lists.json`, clave `lists` (añadir una lista = añadir un objeto, sin tocar código). Ahora mismo está **vacía a propósito**: las listas se acordarán una a una.
+- Generador: `scripts/build_lists.py` (lee la base, escribe `my_<nombre>.m3u8` + `my_<nombre>_epg.xml.gz`; el EPG se recorta del EPG base, sin descargar nada).
+- Prueba en local: `python3 scripts/build_lists.py --dry-run` (conteos y ejemplos, sin escribir) o `--only <nombre>`.
+- En `_examples` hay dos definiciones ya validadas (quitar India/Brasil y solo deportes) para copiar cuando las acordemos.
+
+Filtros disponibles por lista: `include_groups`, `exclude_groups`, `include_countries`, `exclude_countries` (sufijo del `tvg-id`, p. ej. `in`, `br`), `include_name_regex`, `exclude_name_regex`, `keep_unknown_country`, `max_channels`, y `match` (`any`/`all`) para unir reglas de inclusión.
+
+> Nota: el país solo se puede inferir en `curated.m3u8` (ids tipo `algo.us`); en `curated_no_epg.m3u8` los ids son `noepg-*` y no hay idioma ni país. Por eso las derivadas salen solo de la curada.
 
 ## Filtros personales
 
-Edita `scripts/apply-filters.sh` en la rama `personal` para quitar canales que no quieras (adultos, idiomas, etc.). El workflow de refresh lo ejecuta antes de regenerar el EPG.
+Se definen en `scripts/lists.json` y los aplica `scripts/build_lists.py`. Nunca se editan las listas base.
 
 ## Archivos
 
-- `curated.m3u8` / `curated_no_epg.m3u8`: playlists M3U.
-- `curated_epg.xml(.gz)` / `curated_no_epg_epg.xml(.gz)`: guía EPG (XMLTV).
+- `curated.m3u8` / `curated_no_epg.m3u8`: playlists base (solo lectura).
+- `curated_epg.xml(.gz)` / `curated_no_epg_epg.xml(.gz)`: guía EPG base (solo lectura).
+- `my_*.m3u8` / `my_*_epg.xml.gz`: mis listas derivadas y su EPG recortado.
 
 ## Notas
 

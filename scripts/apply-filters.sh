@@ -1,18 +1,18 @@
 #!/usr/bin/env bash
-# Personal playlist filters for the 'personal' branch.
+# Genera las listas derivadas definidas en scripts/lists.json.
 #
-# This script is run by .github/workflows/refresh-epg.yml before rebuilding the EPG.
-# Edit it to shape your own playlists (curated.m3u8 / curated_no_epg.m3u8).
-# Keep it idempotent and safe to run on every scheduled refresh.
+# IMPORTANTE: las listas base (curated.m3u8, curated_epg.xml.gz,
+# curated_no_epg.m3u8, curated_no_epg_epg.xml.gz) son de solo lectura.
+# Se reciben como vienen de los workflows y este script no las modifica:
+# solo las lee y escribe ficheros nuevos (my_*.m3u8 / my_*_epg.xml.gz).
 #
-# Examples (uncomment/adapt):
-#
-# Remove adult channels (by group-title):
-#   grep -v 'group-title="ADULT\|XXX\|Adult"' curated.m3u8 > curated.m3u8.tmp && mv curated.m3u8.tmp curated.m3u8
-#
-# Keep only specific languages/groups (example):
-#   python3 scripts/filter_m3u.py --keep-group "Spanish" --in curated.m3u8 --out curated.m3u8
-#
-# For now this is a no-op so the kickoff stays identical to upstream.
+# Para anadir o cambiar listas, edita scripts/lists.json (no hace falta tocar codigo).
 set -euo pipefail
-echo "No filters configured (kickoff)."
+
+if [ ! -f scripts/lists.json ]; then
+  echo "No scripts/lists.json found; nothing to build."
+  exit 0
+fi
+
+python3 scripts/build_lists.py --out-dir .
+

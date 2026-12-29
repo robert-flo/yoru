@@ -1,0 +1,274 @@
+#!/usr/bin/env python3
+"""Genera listas derivadas y su EPG a partir de las listas base.
+
+Las listas base (curated*.m3u8 y sus EPG) son de solo lectura: este script
+nunca las modifica. Las listas derivadas se declaran en scripts/lists.json y
+se escriben como ficheros nuevos, con su propia cabecera x-tvg-url.
+"""
+
+from __future__ import annotations
+
+import argparse
+import gzip
+import json
+import re
+import sys
+import xml.etree.ElementTree as ET
+from pathlib import Path
+from typing import Any
+
+ATTR_RE = re.compile(r'([\w-]+)="([^"]*)"')
+COUNTRY_RE = re.compile(r"\.([A-Za-z]{2,3})(?:\d+|@[A-Za-z0-9]+)?$")
+NAME_RE = re.compile(r"^[a-z0-9][a-z0-9_-]*$")
+
+BASE_LISTS: dict[str, tuple[str, str]] = {
+    "curated": ("curated.m3u8", "curated_epg.xml.gz"),
+    "no_epg": ("curated_no_epg.m3u8", "curated_no_epg_epg.xml.gz"),
+}
+RESERVED = {"curated", "curated_no_epg", "curated_epg", "curated_no_epg_epg"}
+
+
+def log(message: str) -> None:
+    print(message, file=sys.stderr, flush=True)
+
+
+def read_playlist(path: Path) -> list[dict[str, Any]]:
+    entries: list[dict[str, Any]] = []
+    pending: dict[str, Any] | None = None
+    for raw in path.read_text(encoding="utf-8", errors="replace").splitlines():
+        line = raw.strip()
+        if not line or line.startswith("#EXTM3U"):
+            continue
+        if line.startswith("#EXTINF"):
+            attrs = dict(ATTR_RE.findall(line))
+            name = line.split(",", 1)[1].strip() if "," in line else attrs.get("tvg-name", "")
+            pending = {"attrs": attrs, "name": name, "extinf": raw}
+            continue
+        if line.startswith("#"):
+            continue
+        if pending is not None:
+            pending["url"] = line
+            entries.append(pending)
+            pending = None
+    return entries
+
+
+def channel_id(entry: dict[str, Any]) -> str:
+    return (entry["attrs"].get("tvg-id") or "").strip()
+
+
+def country(entry: dict[str, Any]) -> str | None:
+    match = COUNTRY_RE.search(channel_id(entry))
+    return match.group(1).lower() if match else None
+
+
+def _any_match(values: list[str], entry: dict[str, Any]) -> bool:
+    for pattern in values:
+        if re.search(pattern, entry["name"], re.IGNORECASE):
+            return True
+    return False
+
+
+def filter_entries(entries: list[dict[str, Any]], spec: dict[str, Any]) -> tuple[list[dict[str, Any]], dict[str, int]]:
+    groups_in = [g.lower() for g in spec.get("include_groups", [])]
+    groups_out = [g.lower() for g in spec.get("exclude_groups", [])]
+    countries_in = [c.lower() for c in spec.get("include_countries", [])]
+    countries_out = [c.lower() for c in spec.get("exclude_countries", [])]
+    names_in = spec.get("include_name_regex", [])
+    names_out = spec.get("exclude_name_regex", [])
+    keep_unknown = bool(spec.get("keep_unknown_country", True))
+    mode = spec.get("match", "any")
+    limit = int(spec.get("max_channels", 0) or 0)
+
+    include_rules = []
+    if groups_in:
+        include_rules.append(lambda e: (e["attrs"].get("group-title") or "").lower() in groups_in)
+    if countries_in:
+        include_rules.append(lambda e: country(e) in countries_in)
+    if names_in:
+        include_rules.append(lambda e: _any_match(names_in, e))
+
+    kept: list[dict[str, Any]] = []
+    stats = {"base": len(entries), "dropped_include": 0, "dropped_group": 0, "dropped_country": 0, "dropped_name": 0, "dropped_limit": 0}
+
+    for entry in entries:
+        if include_rules:
+            hits = [rule(entry) for rule in include_rules]
+            if not (any(hits) if mode == "any" else all(hits)):
+                stats["dropped_include"] += 1
+                continue
+        if groups_out and (entry["attrs"].get("group-title") or "").lower() in groups_out:
+            stats["dropped_group"] += 1
+            continue
+        if countries_out:
+            cc = country(entry)
+            if cc in countries_out or (cc is None and not keep_unknown):
+                stats["dropped_country"] += 1
+                continue
+        if names_out and _any_match(names_out, entry):
+            stats["dropped_name"] += 1
+            continue
+        kept.append(entry)
+
+    if limit and len(kept) > limit:
+        stats["dropped_limit"] = len(kept) - limit
+        kept = kept[:limit]
+
+    stats["kept"] = len(kept)
+    return kept, stats
+
+
+def write_playlist(path: Path, entries: list[dict[str, Any]], epg_url: str) -> None:
+    tmp = path.with_name(path.name + ".tmp")
+    with tmp.open("w", encoding="utf-8", newline="\n") as fh:
+        fh.write(f'#EXTM3U x-tvg-url="{epg_url}" url-tvg="{epg_url}" tvg-url="{epg_url}"\n')
+        for entry in entries:
+            fh.write(entry["extinf"].rstrip("\r\n") + "\n")
+            fh.write(entry["url"] + "\n")
+    tmp.replace(path)
+
+
+def write_epg(path: Path, entries: list[dict[str, Any]], base_epg: Path, keep_plain: bool) -> dict[str, int]:
+    wanted = {channel_id(e) for e in entries} - {""}
+    tmp = path.with_name(path.name + ".tmp")
+    programmes = 0
+    with tmp.open("wb") as out:
+        out.write(b'<?xml version="1.0" encoding="UTF-8"?>\n<tv generator-info-name="yoru derived list">\n')
+        for entry in entries:
+            cid = channel_id(entry)
+            if not cid:
+                continue
+            channel = ET.Element("channel", {"id": cid})
+            ET.SubElement(channel, "display-name").text = entry["name"] or cid
+            logo = entry["attrs"].get("tvg-logo")
+            if logo:
+                ET.SubElement(channel, "icon", {"src": logo})
+            out.write(ET.tostring(channel, encoding="utf-8", short_empty_elements=False))
+        with gzip.open(base_epg, "rb") as fh:
+            for _event, elem in ET.iterparse(fh, events=("end",)):
+                tag = elem.tag.rsplit("}", 1)[-1]
+                if tag == "programme":
+                    if (elem.get("channel") or "").strip() in wanted:
+                        out.write(ET.tostring(elem, encoding="utf-8", short_empty_elements=False))
+                        programmes += 1
+                    elem.clear()
+                elif tag == "channel":
+                    elem.clear()
+        out.write(b"</tv>\n")
+    tmp.replace(path)
+
+    gz_path = path.with_name(path.name + ".gz")
+    gz_tmp = gz_path.with_name(gz_path.name + ".tmp")
+    with path.open("rb") as src, gz_tmp.open("wb") as raw:
+        with gzip.GzipFile(filename="", mode="wb", fileobj=raw, mtime=0) as dst:
+            while chunk := src.read(1024 * 1024):
+                dst.write(chunk)
+    gz_tmp.replace(gz_path)
+
+    if not keep_plain:
+        path.unlink()
+
+    return {"channels": len(wanted), "programmes": programmes}
+
+
+def verify(m3u8: Path, epg_gz: Path) -> None:
+    ids = {cid for cid in (channel_id({"attrs": dict(ATTR_RE.findall(line)), "name": ""}) for line in m3u8.read_text(encoding="utf-8").splitlines() if line.startswith("#EXTINF")) if cid}
+    channel_ids: set[str] = set()
+    programmes = 0
+    orphan = 0
+    seen_programme = False
+    with gzip.open(epg_gz, "rb") as fh:
+        for _event, elem in ET.iterparse(fh, events=("end",)):
+            tag = elem.tag.rsplit("}", 1)[-1]
+            if tag == "channel":
+                if seen_programme:
+                    raise RuntimeError(f"{epg_gz.name}: channel after programme")
+                channel_ids.add((elem.get("id") or "").strip())
+                elem.clear()
+            elif tag == "programme":
+                seen_programme = True
+                if (elem.get("channel") or "").strip() not in ids:
+                    orphan += 1
+                programmes += 1
+                elem.clear()
+    missing = ids - channel_ids
+    if missing:
+        raise RuntimeError(f"{m3u8.name}: {len(missing)} ids sin canal en {epg_gz.name}")
+    if orphan:
+        raise RuntimeError(f"{epg_gz.name}: {orphan} programas de canales que no estan en la lista")
+    log(f"  verificado {m3u8.name}: {len(ids)} canales, {programmes} programas")
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--config", default="scripts/lists.json")
+    ap.add_argument("--out-dir", default=".")
+    ap.add_argument("--only", action="append", default=[])
+    ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--verify", action="store_true")
+    args = ap.parse_args()
+
+    config = json.loads(Path(args.config).read_text(encoding="utf-8"))
+    public_base = config.get("public_base", "https://raw.githubusercontent.com/robert-flo/yoru/personal").rstrip("/")
+    lists = config.get("lists", [])
+    if not lists:
+        log("lists.json sin listas: nada que generar")
+        return 0
+
+    out_dir = Path(args.out_dir).resolve()
+    cache: dict[str, list[dict[str, Any]]] = {}
+    failed = 0
+
+    for spec in lists:
+        name = spec.get("name", "")
+        base = spec.get("base", "curated")
+        if name in RESERVED or not NAME_RE.match(name):
+            log(f"ERROR: nombre de lista invalido o reservado: {name!r}")
+            failed += 1
+            continue
+        if base not in BASE_LISTS:
+            log(f"ERROR: base desconocida en {name}: {base!r} (usa {sorted(BASE_LISTS)})")
+            failed += 1
+            continue
+        if args.only and name not in args.only:
+            continue
+
+        m3u_name, epg_name = BASE_LISTS[base]
+        base_m3u = out_dir / m3u_name
+        base_epg = out_dir / epg_name
+        if not base_m3u.exists() or not base_epg.exists():
+            log(f"ERROR: falta {base_m3u.name} o {base_epg.name} para {name}")
+            failed += 1
+            continue
+
+        if base not in cache:
+            cache[base] = read_playlist(base_m3u)
+        kept, stats = filter_entries(cache[base], spec)
+        log(
+            f"{name} (base {base}): {stats['kept']}/{stats['base']} canales "
+            f"[incl:{stats['dropped_include']} grupo:{stats['dropped_group']} "
+            f"pais:{stats['dropped_country']} nombre:{stats['dropped_name']} limite:{stats['dropped_limit']}]"
+        )
+        if args.dry_run:
+            for entry in kept[:10]:
+                log(f"    ej: {entry['name']} | {entry['attrs'].get('group-title','')} | {country(entry) or '??'}")
+            continue
+        if not kept:
+            log(f"ERROR: {name} quedaria vacia; revisa los filtros")
+            failed += 1
+            continue
+
+        epg_url = f"{public_base}/{name}_epg.xml.gz"
+        m3u_path = out_dir / f"{name}.m3u8"
+        epg_path = out_dir / f"{name}_epg.xml"
+        write_playlist(m3u_path, kept, epg_url)
+        info = write_epg(epg_path, kept, base_epg, bool(spec.get("keep_plain_xml", False)))
+        log(f"  -> {m3u_path.name} ({len(kept)} canales), {name}_epg.xml.gz ({info['channels']} canales, {info['programmes']} programas)")
+        if args.verify:
+            verify(m3u_path, out_dir / f"{name}_epg.xml.gz")
+
+    return 1 if failed else 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
