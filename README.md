@@ -55,6 +55,9 @@ sacarla del repo público sin romper las apps. La URL del gist no se escribe aqu
 a propósito: el id vive en los secretos del repo.
 
 - Script: `scripts/publish_gist.py` (crea con `--create` o actualiza con `--gist-id`).
+- En el gist los ficheros se llaman `my_extra.m3u8` y `my_extra_epg.xml`: nombre
+  neutro a propósito (`--as my_extra`). Renombrar no borra la historia del gist,
+  así que para cambiar de nombre hay que crear un gist nuevo y borrar el viejo.
 - Workflow: paso *Publish adult list to secret gist*, que se salta solo si faltan
   los secretos `GIST_TOKEN` (PAT con scope `gist`) y `GIST_ID`.
 - El `.m3u8` del gist lleva la cabecera `tvg-url` reescrita para apuntar al EPG

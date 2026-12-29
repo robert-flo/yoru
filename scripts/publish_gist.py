@@ -42,8 +42,9 @@ def api(method: str, path: str, token: str, payload: dict | None = None) -> dict
         return json.loads(resp.read().decode())
 
 
-def build_files(m3u_path: Path, epg_path: Path, raw_base: str) -> dict:
-    epg_name = f"{m3u_path.stem}_epg.xml"
+def build_files(m3u_path: Path, epg_path: Path, raw_base: str, as_name: str = "") -> dict:
+    stem = as_name or m3u_path.stem
+    epg_name = f"{stem}_epg.xml"
     epg_url = f"{raw_base}/{epg_name}"
     lines = m3u_path.read_text(encoding="utf-8").splitlines()
     if lines:
@@ -54,7 +55,7 @@ def build_files(m3u_path: Path, epg_path: Path, raw_base: str) -> dict:
         )
     epg_text = gzip.decompress(epg_path.read_bytes()).decode("utf-8")
     return {
-        m3u_path.name: {"content": "\n".join(lines) + "\n"},
+        f"{stem}.m3u8": {"content": "\n".join(lines) + "\n"},
         epg_name: {"content": epg_text},
     }
 
@@ -68,6 +69,8 @@ def main() -> int:
     ap.add_argument("--create", action="store_true")
     ap.add_argument("--gist-id", default="")
     ap.add_argument("--token-env", default="GIST_TOKEN")
+    ap.add_argument("--as", dest="as_name", default="", help="nombre base en el gist (sin extension)")
+    ap.add_argument("--remove", action="append", default=[], help="fichero del gist a borrar")
     ap.add_argument("files", nargs=2, help="playlist.m3u8 y epg.xml.gz")
     args = ap.parse_args()
 
@@ -86,7 +89,7 @@ def main() -> int:
         created = api("POST", "/gists", token, {
             "description": DESCRIPTION,
             "public": False,
-            "files": {m3u_path.name: {"content": "#EXTM3U\n"}},
+            "files": {f"{args.as_name or m3u_path.stem}.m3u8": {"content": "#EXTM3U\n"}},
         })
         gist_id = created["id"]
         owner = created["owner"]["login"]
@@ -100,12 +103,17 @@ def main() -> int:
         owner = info["owner"]["login"]
 
     raw_base = raw_base_for(owner, gist_id)
-    files = build_files(m3u_path, epg_path, raw_base)
+    files = build_files(m3u_path, epg_path, raw_base, args.as_name)
+    for old in args.remove:
+        if old not in files:
+            files[old] = None
     updated = api("PATCH", f"/gists/{gist_id}", token, {"description": DESCRIPTION, "files": files})
 
     print(f"gist id: {gist_id}")
     for name in sorted(updated.get("files", {})):
         print(f"  {raw_base}/{name}")
+    for old in args.remove:
+        print(f"  borrado: {old}")
     return 0
 
 
