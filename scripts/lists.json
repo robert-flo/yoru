@@ -34,7 +34,11 @@
         "taboo",
         "sexy",
         "\\bvenus\\b",
-        "\\bsex\\b"
+        "\\bsex\\b",
+        "\\bleo ?tv\\b",
+        "\\berox\\b",
+        "\\bdesire\\b",
+        "^dmf\\b"
       ],
       "keep_name_exceptions": [
         "adult ?swim",
@@ -83,7 +87,11 @@
         "taboo",
         "sexy",
         "\\bvenus\\b",
-        "\\bsex\\b"
+        "\\bsex\\b",
+        "\\bleo ?tv\\b",
+        "\\berox\\b",
+        "\\bdesire\\b",
+        "^dmf\\b"
       ],
       "keep_name_exceptions": [
         "adult ?swim",

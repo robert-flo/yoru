@@ -11,14 +11,22 @@ http://138.59.227.20:8000/play/a0fc/index.m3u8
 http://88.212.7.11/live/test_extasy_hd_hevc/playlist.m3u8
 #EXTINF:-1 tvg-id="Babes.TV.cz" tvg-name="Babes TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8wJ7DHQPtw2Dn8z0B93OB5z8n4j3YIVviCGB4M7jaFHNACJTSAPVQ0-qW&s=10" group-title="General",Babes TV
 http://88.212.7.11/live/test_basbes_hd_hevc/playlist.m3u8
+#EXTINF:-1 tvg-id="Desire.cz" tvg-name="Desire" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgE6m6X9qIevw7-hb77CThCELihuFlt2EGLV5Ap99FqhNj1bjjcA9LuoQ&s=10?raw=true" group-title="General",Desire
+http://88.212.7.11/live/test_desire_hd_hevc/playlist.m3u8
 #EXTINF:-1 tvg-id="DORCEL.TV.ca2" tvg-name="DORCEL TV" tvg-logo="https://redlight.tv/wp-content/uploads/2021/08/dorcel-tv-1024x200.png?raw=true" group-title="General",DORCEL TV
 http://88.212.7.11/live/test_dorcel_hd_hevc/playlist.m3u8
+#EXTINF:-1 tvg-id="Erox.HD.cz" tvg-name="Erox HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThcP4e12M59oZlhLIAnZCDuWlto3GcpLdxEn9e5o82KA&s" group-title="General",Erox HD
+http://88.212.7.11/live/test_erox_hd_hevc/playlist.m3u8
 #EXTINF:-1 tvg-id="Eroxxx.HD.cz" tvg-name="Eroxxx HD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/6b/Eroxxx_HD_%282013%29.svg/revision/latest/scale-to-width-down/250?cb=20171210224500?raw=true" group-title="General",Eroxxx HD
 http://88.212.7.11/live/test_eroxxx_hd_hevc/playlist.m3u8
+#EXTINF:-1 tvg-id="LEO.TV.sk" tvg-name="LEO TV" tvg-logo="https://www.ifcmedia.sk/wp-content/uploads/2021/03/image-18-2048x902.png" group-title="General",LEO TV
+http://88.212.7.11/live/test_leo_hd_hevc/playlist.m3u8
 #EXTINF:-1 tvg-id="Passion.XXX.cz" tvg-name="Passion XXX" tvg-logo="https://iptvx.one/picons/passionxxx.png" group-title="General",Passion XXX
 https://5f22d76e220e1.streamlock.net/canale9/canale9/playlist.m3u8
 #EXTINF:-1 tvg-id="Reality.Kings.TV.cz" tvg-name="Reality Kings TV" tvg-logo="https://www.goiptv.top/upload/REALITY-KINGS-TV-LOGO.png" group-title="General",Reality Kings TV
 http://88.212.7.11/live/test_realitykings_sd_hevc/playlist.m3u8
+#EXTINF:-1 tvg-id="DMF.de" tvg-name="DMF" tvg-logo="https://i.imgur.com/sJaBU7X.jpeg" group-title="Music",DMF
+https://d-m-f.iptv-playoutcenter.de/dmf/dmf1/playlist.m3u8
 #EXTINF:-1 tvg-id="Music.Box.Sexy.cz" tvg-name="Music Box Sexy" tvg-logo="https://musicboxsexy.com/music_box_sexy_logo.png" group-title="Music",Music Box Sexy
 http://88.212.15.50/live/mb_sexy/index.m3u8
 #EXTINF:-1 tvg-id="Brazzers.TV.Europe.cz" tvg-name="Brazzers TV Europe" tvg-logo="https://www.sms.cz/kategorie/televize/bmp/loga/velka/brazzers.png" group-title="General",Brazzers TV Europe
