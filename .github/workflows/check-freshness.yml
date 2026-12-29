@@ -1,0 +1,48 @@
+# Vigilancia temporal: comprueba a diario que las listas y el gist se han
+# regenerado. Se autodesactiva despues del 31/12/2026; cuando pase esa fecha
+# se puede borrar este fichero.
+name: Check freshness
+
+on:
+  schedule:
+    - cron: "35 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Expiración de la vigilancia
+        id: vigia
+        run: |
+          if [ "$(date -u +%Y-%m-%d)" \> "2026-12-31" ]; then
+            echo "La vigilancia termino el 31/12/2026. Borra este workflow."
+            echo "activo=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "activo=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/checkout@v4
+        if: steps.vigia.outputs.activo == 'true'
+
+      - uses: actions/setup-python@v5
+        if: steps.vigia.outputs.activo == 'true'
+        with:
+          python-version: "3.12"
+
+      - name: Verificar frescura
+        if: steps.vigia.outputs.activo == 'true'
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          GIST_TOKEN: ${{ secrets.GIST_TOKEN }}
+          GIST_ID: ${{ secrets.GIST_ID }}
+        run: |
+          set -o pipefail
+          echo "## Estado de las listas" >> "$GITHUB_STEP_SUMMARY"
+          echo '```' >> "$GITHUB_STEP_SUMMARY"
+          python3 scripts/check_freshness.py | tee -a "$GITHUB_STEP_SUMMARY"
+          echo '```' >> "$GITHUB_STEP_SUMMARY"
