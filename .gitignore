@@ -1,0 +1,8 @@
+# Lista privada: se genera en el runner y solo se publica en el gist secreto
+private/
+my_extra.m3u8
+my_extra_epg.xml
+my_extra_epg.xml.gz
+
+# Notas internas del agente
+.openhands/

@@ -3,7 +3,7 @@
 Copia personal tipo *shadow* (no es un fork de GitHub) de las listas IPTV de [`linuxmobile/yoru`](https://github.com/linuxmobile/yoru).
 
 - **`upstream`**: espejo idéntico de lo que publica upstream (solo los 6 archivos de datos). Se actualiza solo.
-- **`personal`**: mi copia independiente (la que uso). Nace idéntica a upstream (kickoff) y se regenera sola a diario con el mismo proceso de EPG que upstream. Aquí puedo aplicar mis propios filtros (quitar adultos/idiomas, etc.) sin depender de nadie.
+- **`personal`**: mi copia independiente (la que uso). Nace idéntica a upstream (kickoff) y se regenera sola a diario con el mismo proceso de EPG que upstream. Aquí puedo aplicar mis propios filtros (quitar contenido no deseado, idiomas, etc.) sin depender de nadie.
 
 > Si upstream desaparece o se vuelve privado, `personal` sigue funcionando porque vive en este repo.
 
@@ -23,8 +23,7 @@ Copia personal tipo *shadow* (no es un fork de GitHub) de las listas IPTV de [`l
 
 - **General** (4.257 canales): `https://raw.githubusercontent.com/robert-flo/yoru/personal/my_general.m3u8`
   + EPG: `https://raw.githubusercontent.com/robert-flo/yoru/personal/my_general_epg.xml.gz`
-- **Extra** (27 canales): `https://raw.githubusercontent.com/robert-flo/yoru/personal/my_extra.m3u8`
-  + EPG: `https://raw.githubusercontent.com/robert-flo/yoru/personal/my_extra_epg.xml.gz`
+- **Extra** (27 canales): no se publica en este repo; copia privada en un gist secreto (ver más abajo).
 - **Deportes** (429 canales): `https://raw.githubusercontent.com/robert-flo/yoru/personal/my_deportes.m3u8`
   + EPG: `https://raw.githubusercontent.com/robert-flo/yoru/personal/my_deportes_epg.xml.gz`
 - **Infantil y juvenil** (44 canales, solo en español): `https://raw.githubusercontent.com/robert-flo/yoru/personal/my_infantil.m3u8`
@@ -48,17 +47,17 @@ ESPN 2
 
 No hace falta el nombre exacto ni el id: se busca por `tvg-id`, luego por nombre exacto y luego por coincidencia única. Si una línea coincide con varios canales entran todos (hasta 10); si coincide con más de 10 se omite y se avisa en el log. Las líneas con `#` son comentarios. Al guardar, la lista se regenera en la siguiente pasada diaria (07:30 UTC) o lanzando a mano el workflow *Refresh EPG*.
 
-### Copia de la lista de adultos en un gist secreto
+### Copia privada en un gist secreto
 
-`my_extra` se publica además en un gist secreto (no listado), para poder
-sacarla del repo público sin romper las apps. La URL del gist no se escribe aquí
-a propósito: el id vive en los secretos del repo.
+`my_extra` **no se publica en el repo**: el workflow la genera en el runner, la
+aparta en `private/` (ignorada por git) y la sube a un gist secreto. La URL no se
+escribe aquí a propósito: el id vive en los secretos del repo.
 
 - Script: `scripts/publish_gist.py` (crea con `--create` o actualiza con `--gist-id`).
 - En el gist los ficheros se llaman `my_extra.m3u8` y `my_extra_epg.xml`: nombre
   neutro a propósito (`--as my_extra`). Renombrar no borra la historia del gist,
   así que para cambiar de nombre hay que crear un gist nuevo y borrar el viejo.
-- Workflow: paso *Publish adult list to secret gist*, que se salta solo si faltan
+- Workflow: paso *Publish private list to secret gist*, que se salta solo si faltan
   los secretos `GIST_TOKEN` (PAT con scope `gist`) y `GIST_ID`.
 - El `.m3u8` del gist lleva la cabecera `tvg-url` reescrita para apuntar al EPG
   del propio gist, y el EPG se sube descomprimido porque el API de gists solo
@@ -113,6 +112,6 @@ Se definen en `scripts/lists.json` y los aplica `scripts/build_lists.py`. Nunca 
 ## Notas
 
 - Los streams son de terceros: algunos pueden fallar o estar geobloqueados.
-- La lista incluye contenido adulto y varios idiomas (puedes filtrarlo en `personal`).
+- La lista incluye contenido no apto para todos los públicos y varios idiomas (puedes filtrarlo en `personal`).
 - La disponibilidad/legalidad depende de tu país. Este repo solo replica/genera la lista.
 - Fuente original: [linuxmobile/yoru](https://github.com/linuxmobile/yoru).
