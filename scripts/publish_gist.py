@@ -2,8 +2,8 @@
 """Publica una lista derivada en un gist secreto de GitHub.
 
 Uso:
-  publish_gist.py --create my_solo_adultos.m3u8 my_solo_adultos_epg.xml.gz
-  publish_gist.py --gist-id <id> my_solo_adultos.m3u8 my_solo_adultos_epg.xml.gz
+  publish_gist.py --create --as my_extra my_extra.m3u8 my_extra_epg.xml.gz
+  publish_gist.py --gist-id <id> --as my_extra my_extra.m3u8 my_extra_epg.xml.gz
 
 El gist es "secreto": no aparece en el perfil ni en buscadores, pero cualquiera
 con el enlace lo lee sin token. El .m3u8 se publica con su cabecera tvg-url

@@ -39,7 +39,7 @@ jobs:
             bash scripts/apply-filters.sh
           fi
 
-      # Copia opcional de my_solo_adultos a un gist secreto. Se salta sola si
+      # Copia opcional de my_extra a un gist secreto. Se salta sola si
       # faltan los secretos GIST_TOKEN / GIST_ID, asi que no rompe nada.
       - name: Publish adult list to secret gist
         continue-on-error: true
@@ -52,7 +52,7 @@ jobs:
             exit 0
           fi
           python3 scripts/publish_gist.py --gist-id "$GIST_ID" --as my_extra \
-            my_solo_adultos.m3u8 my_solo_adultos_epg.xml.gz
+            my_extra.m3u8 my_extra_epg.xml.gz
 
       - name: Commit changes
         run: |

@@ -23,8 +23,8 @@ Copia personal tipo *shadow* (no es un fork de GitHub) de las listas IPTV de [`l
 
 - **Sin adultos** (4.257 canales): `https://raw.githubusercontent.com/robert-flo/yoru/personal/my_sin_adultos.m3u8`
   + EPG: `https://raw.githubusercontent.com/robert-flo/yoru/personal/my_sin_adultos_epg.xml.gz`
-- **Solo adultos** (27 canales): `https://raw.githubusercontent.com/robert-flo/yoru/personal/my_solo_adultos.m3u8`
-  + EPG: `https://raw.githubusercontent.com/robert-flo/yoru/personal/my_solo_adultos_epg.xml.gz`
+- **Extra** (27 canales): `https://raw.githubusercontent.com/robert-flo/yoru/personal/my_extra.m3u8`
+  + EPG: `https://raw.githubusercontent.com/robert-flo/yoru/personal/my_extra_epg.xml.gz`
 - **Deportes** (429 canales): `https://raw.githubusercontent.com/robert-flo/yoru/personal/my_deportes.m3u8`
   + EPG: `https://raw.githubusercontent.com/robert-flo/yoru/personal/my_deportes_epg.xml.gz`
 - **Infantil y juvenil** (44 canales, solo en español): `https://raw.githubusercontent.com/robert-flo/yoru/personal/my_infantil.m3u8`
@@ -50,7 +50,7 @@ No hace falta el nombre exacto ni el id: se busca por `tvg-id`, luego por nombre
 
 ### Copia de la lista de adultos en un gist secreto
 
-`my_solo_adultos` se publica además en un gist secreto (no listado), para poder
+`my_extra` se publica además en un gist secreto (no listado), para poder
 sacarla del repo público sin romper las apps. La URL del gist no se escribe aquí
 a propósito: el id vive en los secretos del repo.
 

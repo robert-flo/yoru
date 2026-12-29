@@ -58,7 +58,7 @@
       ]
     },
     {
-      "name": "my_solo_adultos",
+      "name": "my_extra",
       "base": "curated",
       "include_name_regex": [
         "\\badult",
