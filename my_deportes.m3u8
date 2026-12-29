@@ -669,7 +669,7 @@ http://170.247.204.9:8000/play/a0ag/index.m3u8
 http://181.66.249.246:8000/play/a0dn/index.m3u8
 #EXTINF:-1 tvg-id="Golf.Channel.HD.ca2" tvg-name="Golf Channel HD" tvg-logo="http://dtil.tmsimg.com/assets/GNLZZGG002WHDXG.png?w=360&h=270" group-title="General",Golf Channel HD
 http://38.224.231.176:8000/play/a0b6/index.m3u8
-#EXTINF:-1 tvg-id="Movistar.Deportes.3.es" tvg-name="Movistar Deportes 3" tvg-logo="https://cdn.sincroguia.tv/storage/channels/1060/1060-square.jpg.webp 1x, /img/webp/q75/w120/storage/channels/1060/1060-square.jpg.webp 2x">&#xA;        <img src="/storage/channels/1060/1060-square.jpg" alt="Movistar Deportes 3" group-title="Sports",Movistar Deportes 3
+#EXTINF:-1 tvg-id="Movistar.Deportes.3.es" tvg-name="Movistar Deportes 3" group-title="Sports",Movistar Deportes 3
 http://205.235.6.29:8000/play/a0zd/index.m3u8
 #EXTINF:-1 tvg-id="4102" tvg-name="SPORTV" tvg-logo="https://emby.tmsimg.com/assets/s56103_ll_h15_ad.png" group-title="Sports",SPORTV
 http://srv.mypanel.life:8080/jju4420/NebeQ90Mp1/3806

@@ -21,6 +21,9 @@ ATTR_RE = re.compile(r'([\w-]+)="([^"]*)"')
 COUNTRY_RE = re.compile(r"\.([A-Za-z]{2,3})(?:\d+|@[A-Za-z0-9]+)?$")
 NAME_RE = re.compile(r"^[a-z0-9][a-z0-9_-]*$")
 BANNER_RE = re.compile(r"^\s*(?:[#*=~_-]\s*){2,}")
+LOGO_BAD_RE = re.compile(r'[<>"]| 1x,| 2x')
+KEEP_ATTRS = {"group-title", "catchup", "catchup-source", "catchup-days", "radio", "tvg-shift"}
+ATTR_ORDER = ("tvg-id", "tvg-name", "tvg-logo", "group-title")
 
 BASE_LISTS: dict[str, tuple[str, str]] = {
     "curated": ("curated.m3u8", "curated_epg.xml.gz"),
@@ -42,7 +45,7 @@ def read_playlist(path: Path) -> list[dict[str, Any]]:
             continue
         if line.startswith("#EXTINF"):
             attrs = dict(ATTR_RE.findall(line))
-            name = line.split(",", 1)[1].strip() if "," in line else attrs.get("tvg-name", "")
+            name = split_extinf(line)[1] or attrs.get("tvg-name", "")
             pending = {"attrs": attrs, "name": name, "extinf": raw}
             continue
         if line.startswith("#"):
@@ -51,7 +54,39 @@ def read_playlist(path: Path) -> list[dict[str, Any]]:
             pending["url"] = line
             entries.append(pending)
             pending = None
+    for entry in entries:
+        sanitize_entry(entry)
     return entries
+
+
+def logo_ok(value: str | None) -> bool:
+    return bool(value) and not LOGO_BAD_RE.search(value)
+
+
+def split_extinf(line: str) -> tuple[str, str]:
+    """Separa atributos y nombre por la primera coma fuera de comillas."""
+    quoted = False
+    for idx, char in enumerate(line):
+        if char == '"':
+            quoted = not quoted
+        elif char == "," and not quoted:
+            return line[:idx], line[idx + 1:].strip()
+    return line, ""
+
+
+def sanitize_entry(entry: dict[str, Any]) -> None:
+    """Reconstruye la linea EXTINF si trae basura de scraping (HTML o srcset)."""
+    line = entry["extinf"]
+    attrs = entry["attrs"]
+    logo = attrs.get("tvg-logo")
+    dirty = "<" in line or ">" in line or (logo is not None and not logo_ok(logo))
+    if not dirty:
+        return
+    if logo is not None and not logo_ok(logo):
+        attrs.pop("tvg-logo", None)
+    parts = [f'{k}="{attrs[k]}"' for k in ATTR_ORDER if k in attrs]
+    parts += [f'{k}="{v}"' for k, v in attrs.items() if k not in ATTR_ORDER and (k.startswith("tvg-") or k in KEEP_ATTRS)]
+    entry["extinf"] = f'#EXTINF:-1 {" ".join(parts)},{entry["name"]}'
 
 
 def channel_id(entry: dict[str, Any]) -> str:
@@ -145,7 +180,7 @@ def write_epg(path: Path, entries: list[dict[str, Any]], base_epg: Path, keep_pl
             channel = ET.Element("channel", {"id": cid})
             ET.SubElement(channel, "display-name").text = entry["name"] or cid
             logo = entry["attrs"].get("tvg-logo")
-            if logo:
+            if logo and logo_ok(logo):
                 ET.SubElement(channel, "icon", {"src": logo})
             out.write(ET.tostring(channel, encoding="utf-8", short_empty_elements=False))
         with gzip.open(base_epg, "rb") as fh:

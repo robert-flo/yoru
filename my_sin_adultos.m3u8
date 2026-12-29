@@ -7415,7 +7415,7 @@ http://177.53.153.21:8000/play/a14d/index.m3u8
 http://181.66.249.246:8000/play/a0dn/index.m3u8
 #EXTINF:-1 tvg-id="Golf.Channel.HD.ca2" tvg-name="Golf Channel HD" tvg-logo="http://dtil.tmsimg.com/assets/GNLZZGG002WHDXG.png?w=360&h=270" group-title="General",Golf Channel HD
 http://38.224.231.176:8000/play/a0b6/index.m3u8
-#EXTINF:-1 tvg-id="Movistar.Deportes.3.es" tvg-name="Movistar Deportes 3" tvg-logo="https://cdn.sincroguia.tv/storage/channels/1060/1060-square.jpg.webp 1x, /img/webp/q75/w120/storage/channels/1060/1060-square.jpg.webp 2x">&#xA;        <img src="/storage/channels/1060/1060-square.jpg" alt="Movistar Deportes 3" group-title="Sports",Movistar Deportes 3
+#EXTINF:-1 tvg-id="Movistar.Deportes.3.es" tvg-name="Movistar Deportes 3" group-title="Sports",Movistar Deportes 3
 http://205.235.6.29:8000/play/a0zd/index.m3u8
 #EXTINF:-1 tvg-id="4102" tvg-name="SPORTV" tvg-logo="https://emby.tmsimg.com/assets/s56103_ll_h15_ad.png" group-title="Sports",SPORTV
 http://srv.mypanel.life:8080/jju4420/NebeQ90Mp1/3806
@@ -8081,7 +8081,7 @@ http://45.182.22.53:8000/play/a082/index.m3u8
 http://192.141.98.91:8000/play/a1qq/index.m3u8
 #EXTINF:-1 tvg-id="disneyjuniorwest.us" tvg-name="Disney Junior West" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:US/Disney%20Junior%20HD.png?raw=true" group-title="General",Disney Junior West
 http://38.224.48.4:8000/play/a0pq/index.m3u8
-#EXTINF:-1 tvg-id="Canal.24.horas.Cataluña.es" tvg-name="Canal 24 horas Cataluña" tvg-logo="https://cdn.sincroguia.tv/storage/channels/635-square.jpg.webp 1x, /img/webp/q75/w120/storage/channels/635-square.jpg.webp 2x">&#xA;        <img src="/storage/channels/635-square.jpg" alt="Canal 24 horas Cataluña" group-title="General",Canal 24 horas Cataluña
+#EXTINF:-1 tvg-id="Canal.24.horas.Cataluña.es" tvg-name="Canal 24 horas Cataluña" group-title="General",Canal 24 horas Cataluña
 https://ztnr.rtve.es/ztnr/4952053.m3u8
 #EXTINF:-1 tvg-id="Animal.Planet.ro" tvg-name="Animal Planet" tvg-logo="https://static.cinemagia.ro/img/tv_station/animal-planet.jpg" group-title="Documentary",Animal Planet
 http://181.232.188.21:8282/play/a05o/index.m3u8
@@ -8133,7 +8133,7 @@ http://srv.mypanel.life:8080/jju4420/NebeQ90Mp1/4069
 http://45.186.254.75:8000/play/a0d6/index.m3u8
 #EXTINF:-1 tvg-id="CGTN.Русский.[EU].ua" tvg-name="CGTN Русский [EU]" group-title="News",CGTN Русский [EU]
 http://177.53.153.207:8000/play/a017/index.m3u8
-#EXTINF:-1 tvg-id="CNN.Internacional.es" tvg-name="CNN Internacional" tvg-logo="https://cdn.sincroguia.tv/storage/channels/203-square.jpg.webp 1x, /img/webp/q75/w120/storage/channels/203-square.jpg.webp 2x">&#xA;        <img src="/storage/channels/203-square.jpg" alt="CNN Internacional" group-title="News",CNN Internacional
+#EXTINF:-1 tvg-id="CNN.Internacional.es" tvg-name="CNN Internacional" group-title="News",CNN Internacional
 http://181.78.8.199:8000/play/a0jg/index.m3u8
 #EXTINF:-1 tvg-id="DW.de" tvg-name="DE - DW" tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fsmotret.tv%2Fimages%2Flogo-deutsche-welle.png&f=1&nofb=1&ipt=08baecc7b548ea7e5e2612d6977a47689a25637520828e8cdfe5da07d575fc73" group-title="News",DE - DW
 http://168.228.44.241:9997/play/a02e/index.m3u8
@@ -8157,7 +8157,7 @@ http://45.5.57.58:8000/play/a05c/index.m3u8
 http://45.130.161.15:8000/play/a00j/index.m3u8
 #EXTINF:-1 tvg-id="nick.de" tvg-name="Nick" tvg-logo="https://logo.m3uassets.com/nick.png" group-title="General",Nick
 http://45.186.254.75:8000/play/a01a/index.m3u8
-#EXTINF:-1 tvg-id="Nick.Junior.es" tvg-name="Nick Junior" tvg-logo="https://cdn.sincroguia.tv/storage/channels/687-square.jpg.webp 1x, /img/webp/q75/w120/storage/channels/687-square.jpg.webp 2x">&#xA;        <img src="/storage/channels/687-square.jpg" alt="Nick Junior" group-title="General",Nick Junior
+#EXTINF:-1 tvg-id="Nick.Junior.es" tvg-name="Nick Junior" group-title="General",Nick Junior
 http://186.33.57.100:8000/play/a1fs/index.m3u8
 #EXTINF:-1 tvg-id="4153" tvg-name="PARAMOUNT" tvg-logo="https://iptv-epg.org/images/mmXiiFK7x9PCc343KlSVliVwvaY5JjoJ0gIBrb2Qio280QhvMlLgtmqVY1HWG6G7dfYhQoXO_IQ9jTMVzhM0c-HJi27D_1SOwvr9ShOjDLxT69VYEBXzPTU" group-title="General",PARAMOUNT
 http://181.78.8.199:8000/play/a06u/index.m3u8
