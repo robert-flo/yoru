@@ -21,10 +21,24 @@ http://200.115.120.1:8000/play/ca043/index.m3u8
 http://200.115.120.1:8000/play/ca121/index.m3u8
 #EXTINF:-1 tvg-id="FoxSports3.ar" tvg-name="Fox Sports 3" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Fox_sports_3_logo.svg/960px-Fox_sports_3_logo.svg.png" group-title="Sports",Fox Sports 3
 http://186.33.57.100:8000/play/a1ew/index.m3u8
+#EXTINF:-1 tvg-id="CANAL+LIVE.7.fr" tvg-name="CANAL+LIVE 7" tvg-logo="https://d3b5jqy5xuub7g.cloudfront.net/wp-content/uploads/2024/04/FichaPragramaCanalSieteCierre-1.jpg?raw=true" group-title="General",CANAL+LIVE 7
+https://g1.proy-slo.transport.edge-access.net/b16/ngrp:c7_vivo01_dai_source-20001_all/playlist.m3u8
+#EXTINF:-1 tvg-id="MOTORVISION.at" tvg-name="MOTORVISION" tvg-logo="https://i.imgur.com/5cs5GkJ.png" group-title="General",MOTORVISION
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/motorvision_en/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="Motorvision+.de" tvg-name="Motorvision+" tvg-logo="https://i.imgur.com/v4kj8pI.png" group-title="General",Motorvision+
+https://mvg-mv.otteravision.com/mvg/mv/mv_1080p.m3u8
 #EXTINF:-1 tvg-id="CincinnatiReds.mlb1" tvg-name="US| MLB: CINCINNATI REDS" tvg-logo="https://images.pluto.tv/channels/65cb78b83a116800079e2e35/colorLogoPNG.png" group-title="Series",US| MLB: CINCINNATI REDS
 https://jmp2.uk/plu-65cb78b83a116800079e2e35.m3u8
 #EXTINF:-1 tvg-id="911" tvg-name="- NO EVENT STREAMING - | 8K EXCLUSIVE | ES: MAX PPV 26" tvg-logo="https://images.pluto.tv/channels/65e9766eec9fda0008cb418a/colorLogoPNG.png" group-title="Comedy",- NO EVENT STREAMING - | 8K EXCLUSIVE | ES: MAX PPV 26
 https://jmp2.uk/plu-65e9766eec9fda0008cb418a.m3u8
+#EXTINF:-1 tvg-id="AnimatedFeedDay5AustralianOpen202620260122000006.d120" tvg-name="Animated Feed: Day 5 - Australian Open 2026 (2026-01-22 00:00:06)" tvg-logo="https://images.pluto.tv/channels/6486e8984cfc2c0008b6844e/colorLogoPNG.png" group-title="Comedy",Animated Feed: Day 5 - Australian Open 2026 (2026-01-22 00:00:06)
+https://jmp2.uk/plu-6486e8984cfc2c0008b6844e.m3u8
+#EXTINF:-1 tvg-id="25" tvg-name="Benevento FHD" tvg-logo="https://i.imgur.com/3tqrImm.png" group-title="Culture",Benevento FHD
+https://v2.tustreaming.cl/chiloered/index.m3u8
+#EXTINF:-1 tvg-id="dummy-1915734" tvg-name="CANAL+ LIVE 17 ᴿᴬᵂ" tvg-logo="https://i.ibb.co/2YvKhjW4/Quisqueya-17-AZUL.png" group-title="Culture",CANAL+ LIVE 17 ᴿᴬᵂ
+https://cdn.protvradiostream.com/rtvd17/ngrp:rtvd17_all/playlist.m3u8
+#EXTINF:-1 tvg-id="33" tvg-name="Juve Stabia SD" tvg-logo="https://i.imgur.com/frKCBTN.png" group-title="Culture",Juve Stabia SD
+https://directes-tv-int.3catdirectes.cat/live-content/c33-super3-hls/master.m3u8
 #EXTINF:-1 tvg-id="LRT.Plius.lt" tvg-name="LRT Plius" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/LRT_Plius_Logo_2022.svg/960px-LRT_Plius_Logo_2022.svg.png" group-title="Sports",LRT Plius
 http://stream.mcquack.net/353/index.m3u8
 #EXTINF:-1 tvg-id="Canal.TyC.Sports.ar" tvg-name="Canal TyC Sports" tvg-logo="https://github.com/dvds1151/AR-TV/blob/22cc66e94bdbd51852f892b716eb60f54801f106/icons/07-TyC.png?raw=true" group-title="Sports",Canal TyC Sports
@@ -75,6 +89,10 @@ http://168.228.44.241:9997/play/a09f
 https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8
 #EXTINF:-1 tvg-id="67a52cd4ec91870008a62164" tvg-name="UFC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/92/UFC_Logo.svg?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original?raw=true" group-title="Sports",UFC
 https://jmp2.uk/plu-67a52cd4ec91870008a62164.m3u8
+#EXTINF:-1 tvg-id="Arsenal.epl" tvg-name="EPL - Arsenal" tvg-logo="https://i.imgur.com/DBpVeb0.png" group-title="Documentary",EPL - Arsenal
+https://stream8.cinerama.uz/1414/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="dummy-1915732" tvg-name="CANAL+ LIVE 15 ᴿᴬᵂ" tvg-logo="https://i.imgur.com/r7czgOc.png" group-title="Education",CANAL+ LIVE 15 ᴿᴬᵂ
+https://live-ilce.ovp-vivaro.digital/ovp-origin-abr/ngrp:6359ef999f3fb_all/playlist.m3u8
 #EXTINF:-1 tvg-id="3" tvg-name="DAZN LA LIGA" tvg-logo="https://i.imgur.com/JxTzUEq.png" group-title="Education",DAZN LA LIGA
 https://reflect-channel36-la.cablecast.tv/live-3/live/stream-1/live.m3u8
 #EXTINF:-1 tvg-id="plex.tv.Canela.TV.Deportes.plex" tvg-name="Canela.TV Deportes" tvg-logo="https://i.imgur.com/8Hllkpk.png" group-title="Entertainment",Canela.TV Deportes
@@ -93,8 +111,20 @@ https://a-cdn.klowdtv.com/live2/rightnowtv_720p/playlist.m3u8
 https://liveplay.ycrmt.cn/sxgd/zhpd.m3u8
 #EXTINF:-1 tvg-id="dummy-13853" tvg-name="- NO EVENT STREAMING - | 8K EXCLUSIVE | UK: MXGP PPV 22" tvg-logo="https://i.imgur.com/fAZ2BEZ.png" group-title="General",- NO EVENT STREAMING - | 8K EXCLUSIVE | UK: MXGP PPV 22
 https://tv-stream-test.daydreamer-json.cc/fe8bf835820fb530467f75a9cb761504/master.m3u8
+#EXTINF:-1 tvg-id="26" tvg-name="Benevento HD" tvg-logo="https://i.imgur.com/xJSya25.png" group-title="General",Benevento HD
+https://livestream.telvue.com/pacificaca2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="27" tvg-name="Benevento SD" tvg-logo="https://i.imgur.com/b0ufMkd.png" group-title="General",Benevento SD
+https://livestream.telvue.com/pacificaca1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="dummy-1915735" tvg-name="CANAL+ LIVE 18 ᴿᴬᵂ" tvg-logo="https://i.imgur.com/352jxnd.png" group-title="General",CANAL+ LIVE 18 ᴿᴬᵂ
+https://fox.hostlagarto.com:8081/canal26/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="CANAL+LIVE.19.fr" tvg-name="CANAL+LIVE 19" tvg-logo="https://i.imgur.com/mJN2XNm.png" group-title="General",CANAL+LIVE 19
+https://5790d294af2dc.streamlock.net/tvhdlive/tvhdlive/playlist.m3u8
 #EXTINF:-1 tvg-id="86" tvg-name="DAZN 2" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3780-294x165-FFFFFF.jpg" group-title="General",DAZN 2
 https://video-eu1.streamerr.co/hls/sb77f834a54/live.m3u8
+#EXTINF:-1 tvg-id="31" tvg-name="Juve Stabia FHD" tvg-logo="https://i.imgur.com/sMF7JDm.png" group-title="General",Juve Stabia FHD
+https://183.giatvcdn.com/ssh101/ssh101/tvcotui/playlist.m3u8
+#EXTINF:-1 tvg-id="32" tvg-name="Juve Stabia HD" tvg-logo="https://i.imgur.com/qjm4B0J.png" group-title="General",Juve Stabia HD
+https://cnn.livestreaminggroup.info:3507/live/vtv32live.m3u8
 #EXTINF:-1 tvg-id="13" tvg-name="LALIGA TV HYPERMOTION 7" tvg-logo="https://i.imgur.com/lR5jUSU.jpeg" group-title="General",LALIGA TV HYPERMOTION 7
 https://sunplay-cdn.bitratelabs.com/live/local-channel-fhd/ch13-28754fda0a7f338e8fccfe7206ab9be8_1080p/index.m3u8
 #EXTINF:-1 tvg-id="LATDTVSPORTS1.d120" tvg-name="LAT - DTV SPORTS 1" tvg-logo="https://i.imgur.com/OFSOvpd.jpg" group-title="Sports",LAT - DTV SPORTS 1
@@ -113,6 +143,10 @@ https://2-fss-1.streamhoster.com/pl_122/206858-4405346-1/playlist.m3u8
 https://stream.sen-gt.com/A2itv/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="15" tvg-name="MOVISTAR LA LIGA 5" tvg-logo="https://i.imgur.com/wsJ8Ag2.png" group-title="General",MOVISTAR LA LIGA 5
 https://mc.servidor.stream:19360/8244/8244.m3u8
+#EXTINF:-1 tvg-id="PRIMEUS33FaroeIslandsvsMoldova20261116144300.d120" tvg-name="PRIME US 33|  Faroe Islands vs. Moldova (2026-11-16 14:43:00)" tvg-logo="https://i.imgur.com/Hv6Nk8A.png" group-title="General",PRIME US 33|  Faroe Islands vs. Moldova (2026-11-16 14:43:00)
+https://v0.trm.md/static/streaming-playlists/hls/d5fafab0-9c37-4746-9e7a-b2d6c0427015/master.m3u8
+#EXTINF:-1 tvg-id="USParamount056RBSalzburgvsAraratArmenia20261126130015.d120" tvg-name="US (Paramount 056) | RB Salzburg vs. Ararat_Armenia (2026-11-26 13:00:15)" tvg-logo="https://i.imgur.com/AXmXw9X.png" group-title="General",US (Paramount 056) | RB Salzburg vs. Ararat_Armenia (2026-11-26 13:00:15)
+https://amtv.tulixcdn.com/amtv3/am3abr/index.m3u8
 #EXTINF:-1 tvg-id="318" tvg-name="|IT| SKY SPORT 251 HD" tvg-logo="https://i.imgur.com/l0UO27k.png" group-title="Sports",|IT| SKY SPORT 251 HD
 https://h5cul1yar48um3t.wcetv.com/hls/wcetv318.m3u8
 #EXTINF:-1 tvg-id="340" tvg-name="|IT| SKY SPORT 258 HD" tvg-logo="https://i.imgur.com/RH1zLLs.png" group-title="Sports",|IT| SKY SPORT 258 HD
@@ -153,12 +187,24 @@ http://tv.nrg91.gr:1935/onweb/live/master.m3u8
 https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_80s/SA_LIVE_hls_enc/master.m3u8
 #EXTINF:-1 tvg-id="NapolivChelseaUEFAChampionsLeague2025202620260128195506.d120" tvg-name="Napoli v Chelsea - UEFA Champions League 2025/2026 (2026-01-28 19:55:06)" tvg-logo="https://i.imgur.com/QsANRSu.png" group-title="Music",Napoli v Chelsea - UEFA Champions League 2025/2026 (2026-01-28 19:55:06)
 https://hwlive.streamingmediahosting.com/14215-live/0_obd393sh/playlist.m3u8
+#EXTINF:-1 tvg-id="dummy-16626" tvg-name="UK: 247Box TV HD ◉" tvg-logo="https://i.imgur.com/swFzesA.png" group-title="Music",UK: 247Box TV HD ◉
+http://213.91.179.28:8000/play/a0an
 #EXTINF:-1 tvg-id="[SPEXTV].Sport.Expressen.TV.se" tvg-name="[SPEXTV] Sport Expressen TV" tvg-logo="https://i.imgur.com/ai0BIci.png" group-title="News",[SPEXTV] Sport Expressen TV
 https://cdn0-03837-liveedge0.dna.ip-only.net/03837-liveedge0/smil:03837-tx2/playlist.m3u8
 #EXTINF:-1 tvg-id="16" tvg-name="MOVISTAR LA LIGA 6" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20LaLiga%206.png" group-title="News",MOVISTAR LA LIGA 6
 https://edge.essastream.com/noticias16/playlist.m3u8
 #EXTINF:-1 tvg-id="FoxSportsNews.au" tvg-name="Fox Sports News" tvg-logo="https://i.imgur.com/FhMQrJk.png" group-title="Sports",Fox Sports News
 https://skynewsau-live-premium.akamaized.net/hls/live/2105307/foxsportsnews/live_1080p.m3u8
+#EXTINF:-1 tvg-id="CACCIA.e.Pesca.it" tvg-name="CACCIA e Pesca" tvg-logo="https://i.imgur.com/uZr0cXB.png" group-title="General",CACCIA e Pesca
+http://102.129.186.182:81/cacciapesca/index.m3u8
+#EXTINF:-1 tvg-id="Horse.&.Country.TV.be" tvg-name="Horse & Country TV" tvg-logo="https://i.imgur.com/1x6zYZr.png" group-title="General",Horse & Country TV
+https://hnc-free-viewlift.amagi.tv/HNC_AUSTRALIA.m3u8
+#EXTINF:-1 tvg-id="Italian.Fishing.TV.be" tvg-name="Italian Fishing TV" tvg-logo="https://i.imgur.com/qrn6tUO.png" group-title="General",Italian Fishing TV
+https://fms.premio.link/fishingtv/playlist.m3u8
+#EXTINF:-1 tvg-id="The.Fishing.&.Hunting.Channel.HD.ro" tvg-name="The Fishing & Hunting Channel HD" tvg-logo="https://i.imgur.com/KcTTnUA.png" group-title="General",The Fishing & Hunting Channel HD
+http://88.212.7.14/live/test_fishing_hunting/playlist.m3u8
+#EXTINF:-1 tvg-id="773" tvg-name="|IT| Pesca e Caccia SD" tvg-logo="https://i.imgur.com/nW5dJBl.png" group-title="General",|IT| Pesca e Caccia SD
+http://102.129.186.182:81/pescacaccia/index.m3u8
 #EXTINF:-1 tvg-id="monsterjam.us" tvg-name="Monster Jam" tvg-logo="https://provider-static.plex.tv/epg/cms/production/23824964-562b-4498-9eaa-d6262cb7e0c3/Monster_Jam_Logo_on_Transparent_1500x1000_Casey_Murawski.png" group-title="Sports",Monster Jam
 https://jmp2.uk/plu-65bcc9c8d77d450008b34c6b.m3u8
 #EXTINF:-1 tvg-id="Red.Bull.TV.cz" tvg-name="Red Bull TV" tvg-logo="https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png" group-title="Sports",Red Bull TV
@@ -169,6 +215,10 @@ https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
 https://directes-tv-int.3catdirectes.cat/live-content/esport3-hls/master.m3u8
 #EXTINF:-1 tvg-id="14" tvg-name="MOVISTAR LA LIGA 4" tvg-logo="https://i.imgur.com/TjQP7kS.png" group-title="Religious",MOVISTAR LA LIGA 4
 https://2-fss-2.streamhoster.com/pl_118/amlst:204972-1949480/playlist.m3u8
+#EXTINF:-1 tvg-id="STAN035Day3Wimbledon202620260701100025.d120" tvg-name="STAN 035|  Day 3 - Wimbledon 2026 (2026-07-01 10:00:25)" tvg-logo="https://images.pluto.tv/channels/62bc1784120ba80007935aaa/colorLogoPNG.png" group-title="Series",STAN 035|  Day 3 - Wimbledon 2026 (2026-07-01 10:00:25)
+https://jmp2.uk/plu-62bc1784120ba80007935aaa.m3u8
+#EXTINF:-1 tvg-id="Viaplay.nl" tvg-name="Viaplay" tvg-logo="https://images.pluto.tv/channels/64eca23c9c1e390008524ae6/colorLogoPNG.png" group-title="Series",Viaplay
+https://jmp2.uk/plu-64eca23c9c1e390008524ae6.m3u8
 #EXTINF:-1 tvg-id="5GOLD.il" tvg-name="5GOLD" tvg-logo="https://i.imgur.com/zFLRfXh.png" group-title="Sports",5GOLD
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_gold/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="5SPORT.HD.il" tvg-name="5SPORT HD" tvg-logo="https://i.imgur.com/Msfhpqd.png" group-title="Sports",5SPORT HD
@@ -273,6 +323,8 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2/live.livx/playlist.
 https://s7.iptv-24.net/1452/playlist.m3u8
 #EXTINF:-1 tvg-id="Eurosport.2.(на.укр.).[EU].ua" tvg-name="Eurosport 2 (на укр.) [EU]" tvg-logo="https://i.imgur.com/f56dHgR.png" group-title="Sports",Eurosport 2 (на укр.) [EU]
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2_en/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="Fast&FunBox.HD.pl" tvg-name="Fast&FunBox HD" tvg-logo="https://i.imgur.com/a9ZtP17.png" group-title="Sports",Fast&FunBox HD
+https://dash3.antik.sk/live/test_fast_and_funbox_medium_atk/playlist.m3u8
 #EXTINF:-1 tvg-id="FB.TV.tr" tvg-name="FB TV" tvg-logo="https://i.imgur.com/qBVqtYd.png" group-title="Sports",FB TV
 http://1hskrdto.rocketcdn.com/fenerbahcetv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="plex.tv.FIFA+.plex" tvg-name="FIFA+" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" group-title="Sports",FIFA+
@@ -491,14 +543,22 @@ http://88.212.15.50/live/test_ctsport_25p/playlist.m3u8
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_live/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="411" tvg-name="|IT| CHAMPIONS LEAGUE PRIME VIDEO INFINITY 4 [LIVE EVENTS ONLY]" tvg-logo="https://i.imgur.com/D7Lzqyl.png" group-title="Travel",|IT| CHAMPIONS LEAGUE PRIME VIDEO INFINITY 4 [LIVE EVENTS ONLY]
 http://media4.tripsmarter.com:1935/LiveTV/NOTVHD/playlist.m3u8
+#EXTINF:-1 tvg-id="Bike.Channel.ch" tvg-name="Bike Channel" tvg-logo="https://i.imgur.com/WrNxg2k.png" group-title="General",Bike Channel
+https://018e1901ad234f04ae16388eda6778e5.msvdn.net/live/S94763187/reFXDHQfBndw/playlist.m3u8
+#EXTINF:-1 tvg-id="monepg.la-liga.118979" tvg-name="Celta" tvg-logo="https://i.imgur.com/rwoIF4w.png" group-title="General",Celta
+https://vivo.solumedia.com:19360/celta/celta.m3u8
 #EXTINF:-1 tvg-id="90" tvg-name="DAZN MOTOGP" tvg-logo="https://i.imgur.com/UGnm1jd.png" group-title="General",DAZN MOTOGP
 https://ms2.mx-cd.net/dtv-02/260-2403096/Regio90TV.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="TeleFormula.mx" tvg-name="MX - TeleFormula" tvg-logo="https://i.imgur.com/y0a0xwY.png" group-title="General",MX - TeleFormula
 https://mdstrm.com/live-stream-playlist/62f2c855f7981b5a5a2d8763.m3u8
+#EXTINF:-1 tvg-id="PlutoTVVelocidad.us@LatAm" tvg-name="Pluto TV Velocidad" tvg-logo="https://images.pluto.tv/channels/5dd6dc7480e3550009133d4a/colorLogoPNG.png" group-title="General",Pluto TV Velocidad
+https://jmp2.uk/plu-5dd6dc7480e3550009133d4a.m3u8
 #EXTINF:-1 tvg-id="dummy-1133621" tvg-name="Rugbypass Tv" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:UK/Prime%20Video.png?raw=true" group-title="General",Rugbypass Tv
 https://jmp2.uk/plu-66f137cb483d460008ece053.m3u8
 #EXTINF:-1 tvg-id="tnawrestlingchannel.us" tvg-name="TNA Wrestling Channel" tvg-logo="https://provider-static.plex.tv/epg/cms/production/5d4f68c3-82af-45e7-b2c4-39aff69f3ce0/TNAWrestling_Plex_LogoforDarkBG_1500x1000_-_Alex_TushinghamRDX.png" group-title="General",TNA Wrestling Channel
 https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883039
+#EXTINF:-1 tvg-id="67a52c8397782f00081879aa" tvg-name="Top Barça" tvg-logo="https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork/7c59e962-086b-4d64-afb3-7f83ca8c3377-width200-quality90.jpeg" group-title="General",Top Barça
+https://amg17560-fcb-amg17560c1-rakuten-uk-4891.playouts.now.amagi.tv/playlist/amg17560-fcbarcelona-topbarcaenglish-rakutenuk/playlist.m3u8
 #EXTINF:-1 tvg-id="UEFANationsLeagueIslandiavsLuxemburgoNov161145AMVIX03.d120" tvg-name="UEFA Nations League: Islandia vs Luxemburgo @ Nov 16 11:45 AM :VIX+  03" tvg-logo="https://i.imgur.com/9ql4jXv.png" group-title="General",UEFA Nations League: Islandia vs Luxemburgo @ Nov 16 11:45 AM :VIX+  03
 https://cdn15.live-tv.cloud/ua_infinitas_tv/islandiya-abr/playlist.m3u8
 #EXTINF:-1 tvg-id="WomensSportsNetwork.us" tvg-name="US-P| The Women's Sports Network FHD" tvg-logo="https://i.imgur.com/rhIwUcQ.png" group-title="Sports",US-P| The Women's Sports Network FHD
@@ -519,6 +579,8 @@ https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/8m8cd46i1t/
 https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
 #EXTINF:-1 tvg-id="Canal.ESPN.(Colombia).sv" tvg-name="Canal ESPN (Colombia)" tvg-logo="https://play-lh.googleusercontent.com/EnLecLVpSTkMnX_H6wl7j-6EkDi3mTbGN3wjvzGgim2a5AiL2bUTWWpB--W9Xir10UJB" group-title="General",Canal ESPN (Colombia)
 https://streaming.rtvc.gov.co/TV_Senal_Colombia_live/smil:live.smil/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-id="CANAL+LIVE.9.fr" tvg-name="CANAL+LIVE 9" tvg-logo="https://i.ibb.co/6RrJVHmX/345-3453836-ar-canal-9-el-nueve-el-nueve-logo.png" group-title="General",CANAL+LIVE 9
+https://edge-live19-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzkzODc4NDYwIiwic2lwIjoiMTgxLjEyMy4xNzMuMjEwIiwicGF0aCI6Ii9saXZlL2M2ZWRzL0dvbGZfQ2hhbm5lbC9TQV9MaXZlX2Rhc2hfZW5jLyIsInNlc3Npb25fY2RuX2lkIjoiZGNhMGI5YmRkYmVmNTIyMyIsInNlc3Npb25faWQiOiI4NmJjZjI1ZGNmMDk1ODViMzMwNDY0NjdjMjg1YjE4ZC0xNzkzNzA1NjU5LTQ5NSIsImNsaWVudF9pZCI6ImZsb3c6OTk5OTAwMDA2MzIwMzMzLS1mbG93Ojk5OTkwMDAwNjMyMDMzMzpQIiwiZGV2aWNlX2lkIjoiODZiY2YyNWRjZjA5NTg1YjMzMDQ2NDY3YzI4NWIxOGQiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMjAxLjIzNS42Ni4xMTYiLCJhdWQiOiIzMTciLCJzb3VyY2VzIjpbODUsMTQ0LDIxMCw4Niw4OF19._LJegai4VrET4b17Ez3zaih7uZIi2D_XBD1rrsjvPJgnAj7F3_6blgPIiGc3EpgAJqMOotF7RINWt6j3q-V5-g==/live/c3eds/Canal9/SA_Live_dash_enc/Canal9.mpd
 #EXTINF:-1 tvg-id="cbssportshq.us" tvg-name="CBS Sports HQ" tvg-logo="https://sports.cbsimg.net/images/cbss/ui5/cbssportsv2_200x200.png" group-title="Sports",CBS Sports HQ
 https://a12aivottepl-a.akamaihd.net/gru-nitro/live/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd
 #EXTINF:-1 tvg-id="Claro.Sports.1.mx" tvg-name="Claro Sports 1" tvg-logo="http://45.5.117.57:8200/playlist/tvg-logo/a03z.png" group-title="Sports",Claro Sports 1
@@ -531,6 +593,8 @@ http://38.199.5.160:8000/play/a04q/index.m3u8
 http://158.172.155.130:8000/play/a0am/index.m3u8
 #EXTINF:-1 tvg-id="espnextra.ar" tvg-name="ESPN Extra" tvg-logo="https://photo-tmdb.com/stalker_portal/misc/logos/320/8260.png?44972" group-title="General",ESPN Extra
 http://38.65.175.84:8000/play/a0kf/index.m3u8
+#EXTINF:-1 tvg-id="fastnfunbox.mx" tvg-name="Fastnfunbox" tvg-logo="https://logo.m3uassets.com/fastfunbox.png" group-title="General",Fastnfunbox
+http://38.65.175.84:8000/play/a0mi/index.m3u8
 #EXTINF:-1 tvg-id="Fox.Deportes.HD.us2" tvg-name="Fox Deportes HD" tvg-logo="https://i.ibb.co/YBBb0NdH/s15377-ll-h15-ab.png" group-title="Sports",Fox Deportes HD
 https://otte-netskrt.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd
 #EXTINF:-1 tvg-id="foxsports1.us" tvg-name="Fox Sports 1" tvg-logo="https://logo.m3uassets.com/foxsports1.png" group-title="Sports",Fox Sports 1
@@ -551,6 +615,8 @@ http://45.5.117.57:8200/play/a050/index.m3u8
 http://38.65.175.84:8000/play/a0kj/index.m3u8
 #EXTINF:-1 tvg-id="1721" tvg-name="NFL   | 4k -" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13831.png?ver=91012" group-title="Sports",NFL   | 4k -
 http://38.65.175.84:8000/play/a0kk/index.m3u8
+#EXTINF:-1 tvg-id="Premiere.1.al" tvg-name="Premiere 1" tvg-logo="https://cdn-cms74.hub.directvgo.com/documents/91224/494108/PREMIERE.png/26c4d41e-106d-6892-b429-ca16f94bdff8?t=1666321937327" group-title="General",Premiere 1
+https://a12aivottepl-a.akamaihd.net/gru-nitro/live/dash/enc/nelfyucw9a/out/v1/6ffb2c365ad14f88b154591beb43d1f6/cenc.mpd
 #EXTINF:-1 tvg-id="PXSports.us1" tvg-name="PX SPORTS" tvg-logo="https://cdn.iptvboss.pro/logos/USA/PXSports.us.png" group-title="Sports",PX SPORTS
 http://38.65.175.84:8000/play/a0ku/index.m3u8
 #EXTINF:-1 tvg-id="4103" tvg-name="SPORTV 2" tvg-logo="https://i.ibb.co/JWsVvRhB/Picsart-26-07-03-17-11-33-623.png" group-title="Sports",SPORTV 2
@@ -575,6 +641,8 @@ http://srv.mypanel.life:8080/jju4420/NebeQ90Mp1/4065
 http://srv.mypanel.life:8080/jju4420/NebeQ90Mp1/4030
 #EXTINF:-1 tvg-id="btsport1.uk" tvg-name="BT Sport 1" tvg-logo="https://i.postimg.cc/9MBw83T4/VS-Sports.png" group-title="Sports",BT Sport 1
 http://181.232.188.21:8282/play/a049
+#EXTINF:-1 tvg-id="premiere2.br" tvg-name="Premiere 2" tvg-logo="https://logo.m3uassets.com/premiere2.png" group-title="Sports",Premiere 2
+http://srv.mypanel.life:8080/jju4420/NebeQ90Mp1/3855
 #EXTINF:-1 tvg-id="TRACE.Sports.Stars.HD.sg" tvg-name="TRACE Sports Stars HD" tvg-logo="https://i.postimg.cc/c18vhcJv/TRACE_SPORTS_STARS.png" group-title="Sports",TRACE Sports Stars HD
 https://trace-sportstars-tcl.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="UFC.Fight.Pass.Dummy.us" tvg-name="UFC Fight Pass" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/UFC_Fight_Pass_Logo.svg/220px-UFC_Fight_Pass_Logo.svg.png" group-title="Sports",UFC Fight Pass
@@ -617,6 +685,18 @@ http://38.7.195.44:8000/play/a0a7
 http://38.7.195.44:8000/play/a077
 #EXTINF:-1 tvg-id="4048" tvg-name="BAND SPORTS" tvg-logo="https://emby.tmsimg.com/assets/s54680_ll_h15_ad.png" group-title="Sports",BAND SPORTS
 http://15.204.247.247:8080/BANDSPORTS/index.m3u8
+#EXTINF:-1 tvg-id="4097" tvg-name="PREMIERE 4" tvg-logo="https://iptv-epg.org/images/mqjy6AIf5HuI6q9FVS-NtHAInHcGX2cNQ0zxGQzLG_gQ--FHtEdW_F9YOXqCYRkX-vB79nmcTziQ6c5m5gZu-hwGlXk0kFiIy8rdQEDkIs6mbg" group-title="General",PREMIERE 4
+http://srv.mypanel.life:8080/jju4420/NebeQ90Mp1/4808
+#EXTINF:-1 tvg-id="4101" tvg-name="PREMIERE 8" tvg-logo="https://iptv-epg.org/images/Ivq3KrqXvL276OzrwEdo9JvGX5hRxy0-nRvoRzG_1degpzNBL5I-355hancryoHi911CudnVjw0akGWeELg1CgKXGwXwLyVyqQ5YLyuHt8w72Q" group-title="General",PREMIERE 8
+http://srv.mypanel.life:8080/jju4420/NebeQ90Mp1/7929
+#EXTINF:-1 tvg-id="4094" tvg-name="PREMIERE CLUBES" tvg-logo="https://emby.tmsimg.com/assets/s56084_ll_h15_aa.png" group-title="General",PREMIERE CLUBES
+http://srv.mypanel.life:8080/jju4420/NebeQ90Mp1/4812
+#EXTINF:-1 tvg-id="PREMIERE.d120" tvg-name="PREMIERE ᴴᴰ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQi3QBN-G23tz_50w2DKf8axtyco-7iypL1VgQprba4JtUG8JYMWzOrnLsF&s=10" group-title="General",PREMIERE ᴴᴰ
+http://srv.mypanel.life:8080/jju4420/NebeQ90Mp1/4810
+#EXTINF:-1 tvg-id="CANAL+LIVE.13.fr" tvg-name="CANAL+LIVE 13" group-title="General",CANAL+LIVE 13
+http://170.247.204.9:8000/play/a0ab/index.m3u8
+#EXTINF:-1 tvg-id="CANAL+LIVE.2.fr" tvg-name="CANAL+LIVE 2" group-title="General",CANAL+LIVE 2
+http://201.186.41.99:8001/play/a02y/index.m3u8
 #EXTINF:-1 tvg-id="dummy-37156" tvg-name="WNBA 03 :" tvg-logo="http://icon-tmdb.com/stalker_portal/misc/logos/320/13768.png?ver=4263" group-title="Sports",WNBA 03 :
 http://38.7.197.119:4000/play/a01f/index.m3u8
 #EXTINF:-1 tvg-id="68" tvg-name="M. LIGA CAMPEONES 3" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/CHAP2.png" group-title="General",M. LIGA CAMPEONES 3
@@ -625,16 +705,44 @@ http://45.5.118.152:8000/play/a021/index.m3u8
 http://45.5.118.152:8000/play/a08w/index.m3u8
 #EXTINF:-1 tvg-id="108" tvg-name="REAL MADRID TV" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Real%20Madrid%20TV.png" group-title="General",REAL MADRID TV
 http://45.5.118.152:8000/play/a005/index.m3u8
+#EXTINF:-1 tvg-id="CANAL+LIVE.5.fr" tvg-name="CANAL+LIVE 5" group-title="General",CANAL+LIVE 5
+http://177.53.153.21:8000/play/a13r/index.m3u8
 #EXTINF:-1 tvg-id="tudn.mx" tvg-name="TUDN" tvg-logo="https://logo.m3uassets.com/tudnxtra1.png" group-title="General",TUDN
 http://187.245.231.227:8000/play/a0ut/index.m3u8
+#EXTINF:-1 tvg-id="CANAL+LIVE.14.fr" tvg-name="CANAL+LIVE 14" group-title="General",CANAL+LIVE 14
+http://181.119.177.253:8000/play/a062/index.m3u8
+#EXTINF:-1 tvg-id="CANAL+LIVE.8.fr" tvg-name="CANAL+LIVE 8" group-title="General",CANAL+LIVE 8
+http://181.119.177.253:8000/play/a061/index.m3u8
+#EXTINF:-1 tvg-id="CANAL+LIVE.10.fr" tvg-name="CANAL+LIVE 10" group-title="General",CANAL+LIVE 10
+http://38.224.231.176:8000/play/a08y/index.m3u8
+#EXTINF:-1 tvg-id="CANAL+LIVE.11.fr" tvg-name="CANAL+LIVE 11" group-title="General",CANAL+LIVE 11
+http://181.78.61.202:8000/play/a010
+#EXTINF:-1 tvg-id="CANAL+LIVE.12.fr" tvg-name="CANAL+LIVE 12" group-title="General",CANAL+LIVE 12
+http://45.182.22.53:8000/play/a09b/index.m3u8
+#EXTINF:-1 tvg-id="CANAL+LIVE.4.fr" tvg-name="CANAL+LIVE 4" group-title="General",CANAL+LIVE 4
+http://177.53.153.21:8000/play/a10x/index.m3u8
+#EXTINF:-1 tvg-id="CANAL+LIVE.6.fr" tvg-name="CANAL+LIVE 6" group-title="General",CANAL+LIVE 6
+http://181.119.177.253:8000/play/a05y/index.m3u8
 #EXTINF:-1 tvg-id="DE:.Free.Live.Sports.be" tvg-name="DE: Free Live Sports" tvg-logo="https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork/8a100c1c-f969-42e8-8056-39d7d05fe731.jpeg|https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork/8a100c1c-f969-42e8-8056-39d7d05fe731.jpeg|https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork/8a100c1c-f969-42e8-8056-39d7d05fe731.jpeg|https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork/8a100c1c-f969-42e8-8056-39d7d05fe731.jpeg" group-title="Sports",DE: Free Live Sports
 http://stream.mcquack.net/63/index.m3u8
+#EXTINF:-1 tvg-id="4115" tvg-name="FISH TV HD" tvg-logo="https://iptv-epg.org/images/ggiQBcgVclLDDFeFFVAq2OyB8eQspH_5fi6an6NMekmI8065162AGeFE3vi67cuV_iUD2Qc83AmBdLEdgvZc94z0YOMu40Dja43X0dniog" group-title="Lifestyle",FISH TV HD
+http://srv.mypanel.life:8080/jju4420/NebeQ90Mp1/3969
 #EXTINF:-1 tvg-id="dummy-14719" tvg-name="Boxing  05  :  FURY vs HALL  6PM" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14927.png?ver=41795" group-title="General",Boxing  05  :  FURY vs HALL  6PM
 https://cdn.40mediagroup.com/live/c7eds/ENT_Movies/SA_LIVE_hls_enc/master.m3u8
 #EXTINF:-1 tvg-id="NS.EVENTOS.2..uy" tvg-name="NS EVENTOS 2" tvg-logo="http://resources.nuevosiglo.com.uy/reportv/img/senales/3254.svg" group-title="Movies",NS EVENTOS 2
 http://181.232.188.21:8282/play/a049/index.m3u8
+#EXTINF:-1 tvg-id="dummy-5487" tvg-name="US | Home Feed: WAS at DET" tvg-logo="https://logo.m3uassets.com/nbcpeacock.png" group-title="Movies",US | Home Feed: WAS at DET
+http://45.182.22.53:8000/play/a0as/index.m3u8
+#EXTINF:-1 tvg-id="4095" tvg-name="PREMIERE 2" tvg-logo="https://iptv-epg.org/images/YThdQKM0GWMtNUKAC8QG9dZd9cU_21UA6wreb6m8ujZOJkhwAIcnptV21D6j2EG1j3uLvX8hMjcnjXYgm74BG849rt1pKFe56a4yx4VAdbW3ow" group-title="General",PREMIERE 2
+http://45.130.161.15:8000/play/a00o/index.m3u8
 #EXTINF:-1 tvg-id="DSPORTS.+.HD.dtvsp" tvg-name="DSPORTS + HD" tvg-logo="https://d1oq4398v5395a.cloudfront.net/Thumbnail.ashx?image=LOGOS/canales/AR/1613.png&width=143&height=148" group-title="Sports",DSPORTS + HD
 http://181.232.188.21:8282/play/a04b/index.m3u8
+#EXTINF:-1 tvg-id="757" tvg-name="|IT| MotorTrend HD" tvg-logo="https://ts-logo-cdn.xyz/images/motortrendhd.png" group-title="Documentary",|IT| MotorTrend HD
+http://201.186.41.99:8001/play/a07w/index.m3u8
+#EXTINF:-1 tvg-id="4096" tvg-name="PREMIERE 3" tvg-logo="https://iptv-epg.org/images/jRE_JaLskyc5RhSv1sysux_5dosOJY7iuAsNJoByWn145t4GEKOZ7WVUGoLj3HVqiAKCchEmXZ3CG-NzgRSkOkR3ql43-c5K4kAASb9cYVjO_w" group-title="General",PREMIERE 3
+http://srv.mypanel.life:8080/jju4420/NebeQ90Mp1/4887
+#EXTINF:-1 tvg-id="Premiere.4.al" tvg-name="Premiere 4" tvg-logo="https://vimg.ipko.tv/logo/color/premiere4.png" group-title="General",Premiere 4
+http://srv.mypanel.life:8080/jju4420/NebeQ90Mp1/4888
 #EXTINF:-1 tvg-id="AZTECA.DEPORTES.mx" tvg-name="AZTECA DEPORTES" tvg-logo="https://www.reportv.com.ar/buscador/img/Logos/38707045.jpg" group-title="Sports",AZTECA DEPORTES
 https://jmp2.uk/rok-04be54c79d1f55d0909e684f64f9fb57.m3u8
 #EXTINF:-1 tvg-id="plex.tv.Bassmaster.plex" tvg-name="Bassmaster" tvg-logo="https://img.static-ottera.com/prod/bas/show/thumbnails/poster/2000x2858/roku_2026_season_2000x3000.jpg" group-title="Sports",Bassmaster
@@ -671,5 +779,7 @@ https://jmp2.uk/rok-82bd10ceb52152a7adb6bdc5d776e794.m3u8
 https://jmp2.uk/rok-62f1cd0d4c395a2a8ab72cff688666a0.m3u8
 #EXTINF:-1 tvg-id="SwerveCombat.us" tvg-name="US - Swerve Combat" tvg-logo="https://iptv-epg.org/images/RbMFFeMtFeFRutXx7ozQwXv18pA5kGjSOPtoxOJHID5SlRbB1F6H7VscEcGHV0arcGbBEYzaAuK5mYj8p5IWJ80JOea3ACBR6U6PRxVQe5nVDA" group-title="Sports",US - Swerve Combat
 https://jmp2.uk/rok-8c48bcf59acd57779977b83a41fac919.m3u8
+#EXTINF:-1 tvg-id="SPEEDチャンネル.jp" tvg-name="SPEEDチャンネル" group-title="General",SPEEDチャンネル
+https://jmp2.uk/rok-0597d2a4b388b1497a9bf48812e5d070.m3u8
 #EXTINF:-1 tvg-id="WatchAEW.us" tvg-name="US - Watch AEW" tvg-logo="https://iptv-epg.org/images/OgbKP79xvryQlSGmpF-lZSF9ZYHJlXu4KpJt7sO4WZPFnySgX07XN5o3skDf-gwVvpGuild-D18krwKj2lvZ7J-BNR7H_vK_8425CGa0" group-title="General",US - Watch AEW
 https://jmp2.uk/rok-8346c21c4b5b032cca68a74933e7642b.m3u8
