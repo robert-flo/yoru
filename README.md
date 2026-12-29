@@ -55,6 +55,7 @@ Las 4 listas base son **de solo lectura**: se reciben como vienen y no se filtra
 - Definición: `scripts/lists.json`, clave `lists` (añadir una lista = añadir un objeto, sin tocar código).
 - Generador: `scripts/build_lists.py` (lee la base, escribe `my_<nombre>.m3u8` + `my_<nombre>_epg.xml.gz`; el EPG se recorta del EPG base, sin descargar nada).
 - Prueba en local: `python3 scripts/build_lists.py --dry-run` (conteos y ejemplos, sin escribir) o `--only <nombre>`.
+- Cobertura del EPG de cada lista: `python3 scripts/epg_coverage.py` (añade `--detalle` para ver los canales afectados).
 - Los "banners" de la lista original (`##### ENGLISH #####`, `####### ADULT ... #######`) no son canales: se descartan por defecto (`keep_banners: true` para conservarlos).
 - `keep_name_exceptions` sirve para que un patrón no se lleve por delante canales legítimos (p. ej. *Adult Swim*, *Stingray Pop Adult*, *LA SEXTA*).
 - Las líneas `#EXTINF` que vienen malformadas en la base (logos con HTML/srcset incrustado) se reconstruyen limpias y, si el logo no es una URL válida, se descarta.
