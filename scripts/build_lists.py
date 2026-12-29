@@ -11,6 +11,7 @@ from __future__ import annotations
 import argparse
 import gzip
 import json
+import os
 import re
 import sys
 import unicodedata
@@ -325,6 +326,56 @@ def verify(m3u8: Path, epg_gz: Path) -> None:
     log(f"  verificado {m3u8.name}: {len(ids)} canales, {programmes} programas")
 
 
+PLACEHOLDER_RE = re.compile(r"^@@([A-Z][A-Z0-9_]*)@@$")
+REGEX_KEYS = ("include_name_regex", "exclude_name_regex", "keep_name_exceptions")
+PRIVATE_PATTERNS_DEFAULT = "private/patterns.json"
+
+
+def expand_placeholders(config: dict[str, Any]) -> dict[str, Any]:
+    """Sustituye "@@CLAVE@@" por la lista correspondiente del fichero privado.
+
+    Las palabras clave de filtrado no viven en lists.json (que es publico):
+    estan en private/patterns.json, ignorado por git, o en el secreto
+    PRIVATE_PATTERNS que el workflow escribe ahi antes de compilar.
+    """
+    lists = config.get("lists", [])
+    usa = any(
+        isinstance(item, str) and PLACEHOLDER_RE.match(item)
+        for spec in lists
+        for key in REGEX_KEYS
+        for item in spec.get(key, [])
+    )
+    if not usa:
+        return config
+
+    path = Path(os.environ.get("PRIVATE_PATTERNS", PRIVATE_PATTERNS_DEFAULT))
+    if not path.exists():
+        raise SystemExit(
+            f"ERROR: lists.json usa patrones privados pero no existe {path}. "
+            "Crea el fichero o define la variable PRIVATE_PATTERNS."
+        )
+    datos = json.loads(path.read_text(encoding="utf-8"))
+
+    for spec in lists:
+        for key in REGEX_KEYS:
+            if key not in spec:
+                continue
+            expandido: list[Any] = []
+            for item in spec[key]:
+                m = PLACEHOLDER_RE.match(item) if isinstance(item, str) else None
+                if not m:
+                    expandido.append(item)
+                    continue
+                clave = m.group(1)
+                if clave not in datos:
+                    raise SystemExit(
+                        f"ERROR: falta la clave '{clave}' en {path} (lista {spec.get('name')})"
+                    )
+                expandido.extend(datos[clave])
+            spec[key] = expandido
+    return config
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--config", default="scripts/lists.json")
@@ -334,7 +385,7 @@ def main() -> int:
     ap.add_argument("--verify", action="store_true")
     args = ap.parse_args()
 
-    config = json.loads(Path(args.config).read_text(encoding="utf-8"))
+    config = expand_placeholders(json.loads(Path(args.config).read_text(encoding="utf-8")))
     public_base = config.get("public_base", "https://raw.githubusercontent.com/robert-flo/yoru/personal").rstrip("/")
     lists = config.get("lists", [])
     if not lists:

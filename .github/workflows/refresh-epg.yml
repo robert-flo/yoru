@@ -33,6 +33,19 @@ jobs:
 
       # Las listas base (curated*) son de solo lectura: aqui solo se generan
       # ficheros nuevos (my_*) a partir de ellas y de su EPG ya reconstruido.
+      # Los patrones de filtrado no viven en lists.json (que es publico): se
+      # inyectan aqui desde el secreto PRIVATE_PATTERNS antes de compilar.
+      - name: Write private patterns
+        env:
+          PRIVATE_PATTERNS_JSON: ${{ secrets.PRIVATE_PATTERNS }}
+        run: |
+          if [ -z "${PRIVATE_PATTERNS_JSON}" ]; then
+            echo "ERROR: falta el secreto PRIVATE_PATTERNS"
+            exit 1
+          fi
+          mkdir -p private
+          printf '%s' "${PRIVATE_PATTERNS_JSON}" > private/patterns.json
+
       - name: Build derived lists
         run: |
           if [ -f scripts/apply-filters.sh ]; then
