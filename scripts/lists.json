@@ -392,7 +392,16 @@
         "plex.tv.Pitufo.TV.plex",
         "5ddd7c348520b40009c347e2",
         "6824cda00101510f9eeaa011",
-        "645952687cb4b100084ed52e"
+        "645952687cb4b100084ed52e",
+        "AnimePluto.ar",
+        "PlutoTVAnime.us@LatAm",
+        "NickelodeonTeen.ar",
+        "Teen.Nick.co",
+        "SouthPark.ar",
+        "65df731cec9fda0008b7aa8d",
+        "65df7272ec9fda0008b7a970",
+        "65df73520d4561000817c29b",
+        "65df72db18036500081a8292"
       ],
       "exclude_name_regex": [
         "\\badult",
