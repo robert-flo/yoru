@@ -13,7 +13,8 @@
       ],
       "keep_name_exceptions": [
         "adult ?swim", "stingray", "pop adult", "hot bench", "hot ones",
-        "la sexta", "sky news extra", "sctv", "oxygen"
+        "la sexta", "sky news extra", "sctv", "oxygen",
+        "^adult: fap tv 4\\b", "^adult: latina tv\\b"
       ]
     },
     {

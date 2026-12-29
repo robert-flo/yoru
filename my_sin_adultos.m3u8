@@ -1713,6 +1713,10 @@ https://fuel-streaming-prod01.fuelmedia.io/v1/sem/c4067ddc-0e67-4928-b7ec-624481
 https://content.uplynk.com/channel/9d4e02c9c3544c269d32e6b316792c8f.m3u8
 #EXTINF:-1 tvg-id="ABC.TV.cz" tvg-name="ABC TV" tvg-logo="https://i.imgur.com/DPVQSjM.png" group-title="General",ABC TV
 https://c.mjh.nz/abc-act.m3u8
+#EXTINF:-1 tvg-id="dummy-15734" tvg-name="ADULT: FAP TV 4 ᴿᴬᵂ" tvg-logo="https://i.imgur.com/jZ7g58e.png" group-title="General",ADULT: FAP TV 4 ᴿᴬᵂ
+https://edge.enhdtv.com/faptv/index.m3u8
+#EXTINF:-1 tvg-id="dummy-15722" tvg-name="ADULT: LATINA TV ᴿᴬᵂ" tvg-logo="https://i0.wp.com/latinamedios.com/wp-content/uploads/2023/03/LOGO-LATINA-TV-H-500.png?w=500&ssl=1" group-title="General",ADULT: LATINA TV ᴿᴬᵂ
+https://streamtv.latinamedios.com:3413/live/latinatvlive.m3u8
 #EXTINF:-1 tvg-id="Ajman.TV.HD.ae" tvg-name="Ajman TV HD" tvg-logo="https://i.imgur.com/hVNIwgE.png" group-title="General",Ajman TV HD
 https://cdn1.logichost.in/ajmantv/live/playlist.m3u8
 #EXTINF:-1 tvg-id="Al.Iraqiya.HD.ae" tvg-name="Al Iraqiya HD" tvg-logo="https://i.imgur.com/8qQouTW.jpg" group-title="General",Al Iraqiya HD
