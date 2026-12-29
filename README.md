@@ -27,8 +27,10 @@ Copia personal tipo *shadow* (no es un fork de GitHub) de las listas IPTV de [`l
   + EPG: `https://raw.githubusercontent.com/robert-flo/yoru/personal/my_solo_adultos_epg.xml.gz`
 - **Deportes** (429 canales): `https://raw.githubusercontent.com/robert-flo/yoru/personal/my_deportes.m3u8`
   + EPG: `https://raw.githubusercontent.com/robert-flo/yoru/personal/my_deportes_epg.xml.gz`
-- **Infantil y juvenil** (46 canales, solo en español): `https://raw.githubusercontent.com/robert-flo/yoru/personal/my_infantil.m3u8`
+- **Infantil y juvenil** (44 canales, solo en español): `https://raw.githubusercontent.com/robert-flo/yoru/personal/my_infantil.m3u8`
   + EPG: `https://raw.githubusercontent.com/robert-flo/yoru/personal/my_infantil_epg.xml.gz`
+- **Español** (562 canales, solo canales en español): `https://raw.githubusercontent.com/robert-flo/yoru/personal/my_espanol.m3u8`
+  + EPG: `https://raw.githubusercontent.com/robert-flo/yoru/personal/my_espanol_epg.xml.gz`
 - **Favoritos** (empieza vacía): `https://raw.githubusercontent.com/robert-flo/yoru/personal/my_favorites.m3u8`
   + EPG: `https://raw.githubusercontent.com/robert-flo/yoru/personal/my_favorites_epg.xml.gz`
 - **Favoritos deportes** (empieza vacía, solo canales de `my_deportes`): `https://raw.githubusercontent.com/robert-flo/yoru/personal/my_favorites_sports.m3u8`
