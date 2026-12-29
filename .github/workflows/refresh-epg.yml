@@ -39,6 +39,21 @@ jobs:
             bash scripts/apply-filters.sh
           fi
 
+      # Copia opcional de my_solo_adultos a un gist secreto. Se salta sola si
+      # faltan los secretos GIST_TOKEN / GIST_ID, asi que no rompe nada.
+      - name: Publish adult list to secret gist
+        continue-on-error: true
+        env:
+          GIST_TOKEN: ${{ secrets.GIST_TOKEN }}
+          GIST_ID: ${{ secrets.GIST_ID }}
+        run: |
+          if [ -z "${GIST_TOKEN}" ] || [ -z "${GIST_ID}" ]; then
+            echo "Sin GIST_TOKEN/GIST_ID: se omite la publicacion en el gist"
+            exit 0
+          fi
+          python3 scripts/publish_gist.py --gist-id "$GIST_ID" \
+            my_solo_adultos.m3u8 my_solo_adultos_epg.xml.gz
+
       - name: Commit changes
         run: |
           git config user.name "github-actions[bot]"

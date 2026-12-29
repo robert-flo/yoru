@@ -48,6 +48,19 @@ ESPN 2
 
 No hace falta el nombre exacto ni el id: se busca por `tvg-id`, luego por nombre exacto y luego por coincidencia única. Si una línea coincide con varios canales entran todos (hasta 10); si coincide con más de 10 se omite y se avisa en el log. Las líneas con `#` son comentarios. Al guardar, la lista se regenera en la siguiente pasada diaria (07:30 UTC) o lanzando a mano el workflow *Refresh EPG*.
 
+### Copia de la lista de adultos en un gist secreto
+
+`my_solo_adultos` se publica además en un gist secreto (no listado), para poder
+sacarla del repo público sin romper las apps. La URL del gist no se escribe aquí
+a propósito: el id vive en los secretos del repo.
+
+- Script: `scripts/publish_gist.py` (crea con `--create` o actualiza con `--gist-id`).
+- Workflow: paso *Publish adult list to secret gist*, que se salta solo si faltan
+  los secretos `GIST_TOKEN` (PAT con scope `gist`) y `GIST_ID`.
+- El `.m3u8` del gist lleva la cabecera `tvg-url` reescrita para apuntar al EPG
+  del propio gist, y el EPG se sube descomprimido porque el API de gists solo
+  acepta texto.
+
 ## Cómo usarla en una Smart TV (app IPTV Player)
 
 1. Abre tu app IPTV en la TV.
