@@ -1,6 +1,8 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/robert-flo/yoru/personal/my_solo_adultos_epg.xml.gz" url-tvg="https://raw.githubusercontent.com/robert-flo/yoru/personal/my_solo_adultos_epg.xml.gz" tvg-url="https://raw.githubusercontent.com/robert-flo/yoru/personal/my_solo_adultos_epg.xml.gz"
 #EXTINF:-1 tvg-id="Brazzers.TV.HD.gr" tvg-name="Brazzers TV HD" tvg-logo="https://images-web.forthnet-be.cdn.united.cloud/8a397d12/2025/04/28/850e9700-822b-4c56-9cf7-cad245ddfc1f_xl.png" group-title="General",Brazzers TV HD
 http://200.115.120.1:8000/play/ca98/index.m3u8
+#EXTINF:-1 tvg-id="goldenpremier.mx" tvg-name="Golden Premier" tvg-logo="https://logo.m3uassets.com/aprendetv.png" group-title="General",Golden Premier
+http://38.210.105.10:8000/play/a0hs/index.m3u8
 #EXTINF:-1 tvg-id="Hustler.TV.HD.be" tvg-name="Hustler TV HD" tvg-logo="http://dtil.tmsimg.com/assets/s99147_ll_h15_aa.png?w=360&h=270" group-title="General",Hustler TV HD
 http://200.115.120.1:8000/play/ca96/index.m3u8
 #EXTINF:-1 tvg-id="PLAYBOY..uy" tvg-name="PLAYBOY" group-title="General",PLAYBOY
@@ -29,6 +31,10 @@ http://88.212.7.11/live/test_realitykings_sd_hevc/playlist.m3u8
 https://edge13.vedge.infomaniak.com/livecast/ik:event/manifest.m3u8
 #EXTINF:-1 tvg-id="CARAC.5.ch" tvg-name="CARAC 5" tvg-logo="https://i.imgur.com/giDfku4.png" group-title="Entertainment",CARAC 5
 https://lfmmd.vedge.infomaniak.com/livecast/ik:carac5/manifest.m3u8
+#EXTINF:-1 tvg-id="GoldenPremier.mx" tvg-name="MX - Golden Premier" tvg-logo="https://i.imgur.com/JMa7jws.png" group-title="Movies",MX - Golden Premier
+http://200.57.28.141:8540/play/a0ln
+#EXTINF:-1 tvg-id="GoldenPremier2.mx" tvg-name="MX - Golden Premier 2" tvg-logo="https://i.imgur.com/GBlvQBI.png" group-title="Movies",MX - Golden Premier 2
+http://200.57.28.141:8540/play/a0lo
 #EXTINF:-1 tvg-id="DMF.de" tvg-name="DMF" tvg-logo="https://i.imgur.com/sJaBU7X.jpeg" group-title="Music",DMF
 https://d-m-f.iptv-playoutcenter.de/dmf/dmf1/playlist.m3u8
 #EXTINF:-1 tvg-id="Music.Box.Sexy.cz" tvg-name="Music Box Sexy" tvg-logo="https://musicboxsexy.com/music_box_sexy_logo.png" group-title="Music",Music Box Sexy
@@ -37,9 +43,13 @@ http://88.212.15.50/live/mb_sexy/index.m3u8
 http://stream.mcquack.net/53/index.m3u8
 #EXTINF:-1 tvg-id="Playboy.TV.Europe.nl" tvg-name="Playboy TV Europe" tvg-logo="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/intent/NL_000217_019123/channelLogo?type=channel" group-title="General",Playboy TV Europe
 http://stream.mcquack.net/290/index.m3u8
+#EXTINF:-1 tvg-id="goldenpremier2.mx" tvg-name="Golden Premier 2" tvg-logo="http://45.5.117.57:8200/playlist/tvg-logo/a0gm.png" group-title="General",Golden Premier 2
+http://45.5.117.57:8200/play/a0gm/index.m3u8
 #EXTINF:-1 tvg-id="Playboy.HD.us2" tvg-name="Playboy HD" tvg-logo="http://dtil.tmsimg.com/assets/s50404_ll_h15_aa.png?w=360&h=270" group-title="General",Playboy HD
 http://38.199.5.160:8000/play/a0bp/index.m3u8
 #EXTINF:-1 tvg-id="SEXTREME..uy" tvg-name="SEXTREME" tvg-logo="http://resources.nuevosiglo.com.uy/reportv/img/senales/3293.svg" group-title="General",SEXTREME
 http://38.199.5.160:8000/play/a0c7/index.m3u8
 #EXTINF:-1 tvg-id="VENUS..uy" tvg-name="VENUS" group-title="General",VENUS
 http://45.188.229.33:8000/play/a1k2/index.m3u8
+#EXTINF:-1 tvg-id="GOLDEN.PREMIER.HD..uy" tvg-name="GOLDEN PREMIER HD" tvg-logo="http://resources.nuevosiglo.com.uy/reportv/img/senales/2527.svg" group-title="General",GOLDEN PREMIER HD
+http://177.53.153.21:8000/play/a111/index.m3u8

@@ -39,8 +39,6 @@ http://138.59.227.20:8000/play/a06v/index.m3u8
 http://181.224.255.210:8001/play/a0qv/index.m3u8
 #EXTINF:-1 tvg-id="goldenedge.mx" tvg-name="Golden Edge" tvg-logo="https://logo.m3uassets.com/goldenedge.png" group-title="Español",Golden Edge
 http://181.224.255.210:8001/play/a0qu/index.m3u8
-#EXTINF:-1 tvg-id="goldenpremier.mx" tvg-name="Golden Premier" tvg-logo="https://logo.m3uassets.com/aprendetv.png" group-title="Español",Golden Premier
-http://38.210.105.10:8000/play/a0hs/index.m3u8
 #EXTINF:-1 tvg-id="AztecaGuatemala.gt" tvg-name="GT - Azteca Guatemala" tvg-logo="https://iptv-epg.org/images/CkHHg7Ov0J0j4qWu-QpExE_skmjLFXg8vx-OScNOxPvdXnF97CP26L88_qISVkuuetnZDZiQ0wHT-w1BnpX_naQ_yPHm3d001oSIbjUdxfKPy_8QfufaLR-gOw" group-title="Español",GT - Azteca Guatemala
 http://200.115.120.1:8000/play/ca060/index.m3u8
 #EXTINF:-1 tvg-id="HBOFamily.ar" tvg-name="HBO Family" group-title="Español",HBO Family
@@ -479,10 +477,6 @@ https://jmp2.uk/plu-5f1ac9a2d3611d0007a844bb.m3u8
 https://jmp2.uk/plu-5b4e69e08291147bd04a9fd7.m3u8
 #EXTINF:-1 tvg-id="ESRAKUTENTVDRAMAMOVIES.d120" tvg-name="ES - RAKUTEN TV DRAMA MOVIES ᴿᴬᵂ" tvg-logo="https://i.imgur.com/Meew6eX.png" group-title="Español",ES - RAKUTEN TV DRAMA MOVIES ᴿᴬᵂ
 https://a7089c89d85f453d850c4a1518b43076.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6092/master.m3u8
-#EXTINF:-1 tvg-id="GoldenPremier.mx" tvg-name="MX - Golden Premier" tvg-logo="https://i.imgur.com/JMa7jws.png" group-title="Español",MX - Golden Premier
-http://200.57.28.141:8540/play/a0ln
-#EXTINF:-1 tvg-id="GoldenPremier2.mx" tvg-name="MX - Golden Premier 2" tvg-logo="https://i.imgur.com/GBlvQBI.png" group-title="Español",MX - Golden Premier 2
-http://200.57.28.141:8540/play/a0lo
 #EXTINF:-1 tvg-id="StarAction.py" tvg-name="PY - Star Action" tvg-logo="https://i.imgur.com/XD1Tpet.png" group-title="Español",PY - Star Action
 http://85.237.89.159:3342/ar-s/STAR-Action-HD/index.m3u8
 #EXTINF:-1 tvg-id="SONY.HD.uy" tvg-name="SONY HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Sony_Movies_Logo.svg/500px-Sony_Movies_Logo.svg.png" group-title="Español",SONY HD
@@ -823,8 +817,6 @@ http://45.188.229.33:8000/play/a1b1/index.m3u8
 http://45.5.117.57:8200/play/a04z/index.m3u8
 #EXTINF:-1 tvg-id="ElGarageTV.ar" tvg-name="Garage TV" tvg-logo="https://tiburoniptv-sv3.pages.dev/logos/argentina/elgaragetv.png" group-title="Español",Garage TV
 https://edge-live19-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzkzODc4NDYwIiwic2lwIjoiMTgxLjEyMy4xNzMuMjEwIiwicGF0aCI6Ii9saXZlL2M2ZWRzL0dvbGZfQ2hhbm5lbC9TQV9MaXZlX2Rhc2hfZW5jLyIsInNlc3Npb25fY2RuX2lkIjoiZGNhMGI5YmRkYmVmNTIyMyIsInNlc3Npb25faWQiOiI4NmJjZjI1ZGNmMDk1ODViMzMwNDY0NjdjMjg1YjE4ZC0xNzkzNzA1NjU5LTQ5NSIsImNsaWVudF9pZCI6ImZsb3c6OTk5OTAwMDA2MzIwMzMzLS1mbG93Ojk5OTkwMDAwNjMyMDMzMzpQIiwiZGV2aWNlX2lkIjoiODZiY2YyNWRjZjA5NTg1YjMzMDQ2NDY3YzI4NWIxOGQiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMjAxLjIzNS42Ni4xMTYiLCJhdWQiOiIzMTciLCJzb3VyY2VzIjpbODUsMTQ0LDIxMCw4Niw4OF19._LJegai4VrET4b17Ez3zaih7uZIi2D_XBD1rrsjvPJgnAj7F3_6blgPIiGc3EpgAJqMOotF7RINWt6j3q-V5-g==/live/c6eds/El_Garage/SA_Live_dash_enc/El_Garage.mpd
-#EXTINF:-1 tvg-id="goldenpremier2.mx" tvg-name="Golden Premier 2" tvg-logo="http://45.5.117.57:8200/playlist/tvg-logo/a0gm.png" group-title="Español",Golden Premier 2
-http://45.5.117.57:8200/play/a0gm/index.m3u8
 #EXTINF:-1 tvg-id="LaLiga+.es" tvg-name="LaLiga+" tvg-logo="http://45.5.117.57:8200/playlist/tvg-logo/a050.png" group-title="Español",LaLiga+
 http://45.5.117.57:8200/play/a050/index.m3u8
 #EXTINF:-1 tvg-id="Mas.Chic.co" tvg-name="Mas Chic" group-title="Español",Mas Chic

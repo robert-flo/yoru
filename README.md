@@ -21,15 +21,15 @@ Copia personal tipo *shadow* (no es un fork de GitHub) de las listas IPTV de [`l
 
 **Mis listas derivadas** (salen de la curada; la base no se toca):
 
-- **Sin adultos** (4.262 canales): `https://raw.githubusercontent.com/robert-flo/yoru/personal/my_sin_adultos.m3u8`
+- **Sin adultos** (4.257 canales): `https://raw.githubusercontent.com/robert-flo/yoru/personal/my_sin_adultos.m3u8`
   + EPG: `https://raw.githubusercontent.com/robert-flo/yoru/personal/my_sin_adultos_epg.xml.gz`
-- **Solo adultos** (22 canales): `https://raw.githubusercontent.com/robert-flo/yoru/personal/my_solo_adultos.m3u8`
+- **Solo adultos** (27 canales): `https://raw.githubusercontent.com/robert-flo/yoru/personal/my_solo_adultos.m3u8`
   + EPG: `https://raw.githubusercontent.com/robert-flo/yoru/personal/my_solo_adultos_epg.xml.gz`
 - **Deportes** (429 canales): `https://raw.githubusercontent.com/robert-flo/yoru/personal/my_deportes.m3u8`
   + EPG: `https://raw.githubusercontent.com/robert-flo/yoru/personal/my_deportes_epg.xml.gz`
 - **Infantil y juvenil** (44 canales, solo en español): `https://raw.githubusercontent.com/robert-flo/yoru/personal/my_infantil.m3u8`
   + EPG: `https://raw.githubusercontent.com/robert-flo/yoru/personal/my_infantil_epg.xml.gz`
-- **Español** (562 canales, solo canales en español): `https://raw.githubusercontent.com/robert-flo/yoru/personal/my_espanol.m3u8`
+- **Español** (558 canales, solo canales en español): `https://raw.githubusercontent.com/robert-flo/yoru/personal/my_espanol.m3u8`
   + EPG: `https://raw.githubusercontent.com/robert-flo/yoru/personal/my_espanol_epg.xml.gz`
 - **Favoritos** (empieza vacía): `https://raw.githubusercontent.com/robert-flo/yoru/personal/my_favorites.m3u8`
   + EPG: `https://raw.githubusercontent.com/robert-flo/yoru/personal/my_favorites_epg.xml.gz`

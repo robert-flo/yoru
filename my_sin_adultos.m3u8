@@ -75,8 +75,6 @@ http://181.224.255.210:8001/play/a0qv/index.m3u8
 http://181.224.255.210:8001/play/a0qu/index.m3u8
 #EXTINF:-1 tvg-id="GOLDEN.HD.uy" tvg-name="GOLDEN HD" tvg-logo="https://www.reportv.com.ar/buscador/img/Logos/12665437.jpg" group-title="General",GOLDEN HD
 http://45.173.231.22:8000/play/a0cp/index.m3u8
-#EXTINF:-1 tvg-id="goldenpremier.mx" tvg-name="Golden Premier" tvg-logo="https://logo.m3uassets.com/aprendetv.png" group-title="General",Golden Premier
-http://38.210.105.10:8000/play/a0hs/index.m3u8
 #EXTINF:-1 tvg-id="AztecaGuatemala.gt" tvg-name="GT - Azteca Guatemala" tvg-logo="https://iptv-epg.org/images/CkHHg7Ov0J0j4qWu-QpExE_skmjLFXg8vx-OScNOxPvdXnF97CP26L88_qISVkuuetnZDZiQ0wHT-w1BnpX_naQ_yPHm3d001oSIbjUdxfKPy_8QfufaLR-gOw" group-title="General",GT - Azteca Guatemala
 http://200.115.120.1:8000/play/ca060/index.m3u8
 #EXTINF:-1 tvg-id="HBOFamily.ar" tvg-name="HBO Family" group-title="General",HBO Family
@@ -3371,10 +3369,6 @@ https://moviesphereuk-samsunguk.amagi.tv/playlist.m3u8
 http://88.212.7.14/live/mozi_plusz/index.m3u8
 #EXTINF:-1 tvg-id="Moziverzum.hu" tvg-name="Moziverzum" tvg-logo="https://i.imgur.com/NMifecQ.png" group-title="Movies",Moziverzum
 http://88.212.7.14/live/moziverzum/index.m3u8
-#EXTINF:-1 tvg-id="GoldenPremier.mx" tvg-name="MX - Golden Premier" tvg-logo="https://i.imgur.com/JMa7jws.png" group-title="Movies",MX - Golden Premier
-http://200.57.28.141:8540/play/a0ln
-#EXTINF:-1 tvg-id="GoldenPremier2.mx" tvg-name="MX - Golden Premier 2" tvg-logo="https://i.imgur.com/GBlvQBI.png" group-title="Movies",MX - Golden Premier 2
-http://200.57.28.141:8540/play/a0lo
 #EXTINF:-1 tvg-id="mytimemovienetwork.us" tvg-name="MyTime Movie Network" tvg-logo="https://i.imgur.com/pw4NZK1.png" group-title="Movies",MyTime Movie Network
 https://appletree-mytimeuk-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="plex.tv.NEW.K.MOVIES.plex" tvg-name="NEW K.MOVIES" tvg-logo="https://i.imgur.com/wCgirjc.png" group-title="Movies",NEW K.MOVIES
@@ -7255,8 +7249,6 @@ https://edge-live19-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.ey
 https://edge-live19-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzkzODc4NDYwIiwic2lwIjoiMTgxLjEyMy4xNzMuMjEwIiwicGF0aCI6Ii9saXZlL2M2ZWRzL0dvbGZfQ2hhbm5lbC9TQV9MaXZlX2Rhc2hfZW5jLyIsInNlc3Npb25fY2RuX2lkIjoiZGNhMGI5YmRkYmVmNTIyMyIsInNlc3Npb25faWQiOiI4NmJjZjI1ZGNmMDk1ODViMzMwNDY0NjdjMjg1YjE4ZC0xNzkzNzA1NjU5LTQ5NSIsImNsaWVudF9pZCI6ImZsb3c6OTk5OTAwMDA2MzIwMzMzLS1mbG93Ojk5OTkwMDAwNjMyMDMzMzpQIiwiZGV2aWNlX2lkIjoiODZiY2YyNWRjZjA5NTg1YjMzMDQ2NDY3YzI4NWIxOGQiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMjAxLjIzNS42Ni4xMTYiLCJhdWQiOiIzMTciLCJzb3VyY2VzIjpbODUsMTQ0LDIxMCw4Niw4OF19._LJegai4VrET4b17Ez3zaih7uZIi2D_XBD1rrsjvPJgnAj7F3_6blgPIiGc3EpgAJqMOotF7RINWt6j3q-V5-g==/live/c7eds/GEN_TV/SA_Live_dash_enc/GEN_TV.mpd
 #EXTINF:-1 tvg-id="GINX.cy" tvg-name="GINX" tvg-logo="https://cablenet.com.cy/wp-content/plugins/tv-guide-plugin/assets/logos/51508.png" group-title="General",GINX
 http://38.65.175.84:8000/play/a0kx/index.m3u8
-#EXTINF:-1 tvg-id="goldenpremier2.mx" tvg-name="Golden Premier 2" tvg-logo="http://45.5.117.57:8200/playlist/tvg-logo/a0gm.png" group-title="General",Golden Premier 2
-http://45.5.117.57:8200/play/a0gm/index.m3u8
 #EXTINF:-1 tvg-id="4145" tvg-name="HBO PLUS" tvg-logo="https://emby.tmsimg.com/assets/s98076_ll_h15_bd.png" group-title="General",HBO PLUS
 http://45.170.130.224:8000/play/a01j/index.m3u8
 #EXTINF:-1 tvg-id="HISTORY..uy" tvg-name="HISTORY" tvg-logo="https://solparaguay.qvixprimary.com/assets/resources/img/channels/history_35d4adf0c46645739a6469195340c40e.png" group-title="General",HISTORY
@@ -8023,8 +8015,6 @@ http://23.237.104.106:8080/USA_TRUTV/index.m3u8?takodachi
 http://181.78.8.199:8000/play/a0ab
 #EXTINF:-1 tvg-id="GOLDEN.PLUS..uy" tvg-name="GOLDEN PLUS" group-title="General",GOLDEN PLUS
 http://38.7.197.119:4000/play/a008/index.m3u8
-#EXTINF:-1 tvg-id="GOLDEN.PREMIER.HD..uy" tvg-name="GOLDEN PREMIER HD" tvg-logo="http://resources.nuevosiglo.com.uy/reportv/img/senales/2527.svg" group-title="General",GOLDEN PREMIER HD
-http://177.53.153.21:8000/play/a111/index.m3u8
 #EXTINF:-1 tvg-id="4095" tvg-name="PREMIERE 2" tvg-logo="https://iptv-epg.org/images/YThdQKM0GWMtNUKAC8QG9dZd9cU_21UA6wreb6m8ujZOJkhwAIcnptV21D6j2EG1j3uLvX8hMjcnjXYgm74BG849rt1pKFe56a4yx4VAdbW3ow" group-title="General",PREMIERE 2
 http://45.130.161.15:8000/play/a00o/index.m3u8
 #EXTINF:-1 tvg-id="Golden.py" tvg-name="PY - Golden" tvg-logo="https://i.postimg.cc/0QkZT8tL/golden.png" group-title="General",PY - Golden

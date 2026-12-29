@@ -40,7 +40,8 @@
         "\\bdesire\\b",
         "^dmf\\b",
         "^carac ?1\\b",
-        "^carac ?5\\b"
+        "^carac ?5\\b",
+        "\\bgolden premier\\b"
       ],
       "keep_name_exceptions": [
         "adult ?swim",
@@ -95,7 +96,8 @@
         "\\bdesire\\b",
         "^dmf\\b",
         "^carac ?1\\b",
-        "^carac ?5\\b"
+        "^carac ?5\\b",
+        "\\bgolden premier\\b"
       ],
       "keep_name_exceptions": [
         "adult ?swim",
@@ -713,7 +715,8 @@
         "^dmf\\b",
         "^nhk world",
         "cnn internacional",
-        "^rede ?tv\\b"
+        "^rede ?tv\\b",
+        "\\bgolden premier\\b"
       ],
       "dedupe_by_name": true,
       "group_title": "Español"
