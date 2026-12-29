@@ -316,7 +316,14 @@
         "juve stabia",
         "\\bbarça\\b",
         "\\bbarca\\b",
-        "viaplay"
+        "viaplay",
+        "^(sampdoria|pisa|palermo|catanzaro|cremonese|modena|mantova|padova|ascoli|cesena|avellino|arezzo|südtirol|sudtirol|virtus entella)\\b",
+        "cagliari",
+        "big ten",
+        "inter 24/7",
+        "yes network",
+        "sec network",
+        "ballcasterz"
       ],
       "exclude_name_regex": [
         "filmbox",

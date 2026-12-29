@@ -25,7 +25,7 @@ Copia personal tipo *shadow* (no es un fork de GitHub) de las listas IPTV de [`l
   + EPG: `https://raw.githubusercontent.com/robert-flo/yoru/personal/my_sin_adultos_epg.xml.gz`
 - **Solo adultos** (20 canales): `https://raw.githubusercontent.com/robert-flo/yoru/personal/my_solo_adultos.m3u8`
   + EPG: `https://raw.githubusercontent.com/robert-flo/yoru/personal/my_solo_adultos_epg.xml.gz`
-- **Deportes** (392 canales): `https://raw.githubusercontent.com/robert-flo/yoru/personal/my_deportes.m3u8`
+- **Deportes** (429 canales): `https://raw.githubusercontent.com/robert-flo/yoru/personal/my_deportes.m3u8`
   + EPG: `https://raw.githubusercontent.com/robert-flo/yoru/personal/my_deportes_epg.xml.gz`
 
 ## Cómo usarla en una Smart TV (app IPTV Player)
