@@ -95,6 +95,43 @@ def channel_id(entry: dict[str, Any]) -> str:
     return (entry["attrs"].get("tvg-id") or "").strip()
 
 
+MAX_AMBIGUOUS = 10
+
+
+def read_picks(path: Path) -> list[str]:
+    """Lineas utiles de un fichero de favoritos (una por canal, # comenta)."""
+    if not path.exists():
+        return []
+    picks = []
+    for raw in path.read_text(encoding="utf-8").splitlines():
+        line = raw.strip()
+        if line and not line.startswith("#"):
+            picks.append(line)
+    return picks
+
+
+def resolve_pick(pick: str, entries: list[dict[str, Any]]) -> tuple[list[dict[str, Any]], str]:
+    """Resuelve una linea a canales: id exacto, nombre exacto o coincidencia unica."""
+    low = pick.lower()
+    by_id = [e for e in entries if channel_id(e).lower() == low]
+    if by_id:
+        return by_id, ""
+    key = name_key(pick)
+    if not key:
+        return [], "linea vacia"
+    exact = [e for e in entries if name_key(e["name"]) == key]
+    if exact:
+        return exact, ""
+    partial = [e for e in entries if key in name_key(e["name"])]
+    if len(partial) == 1:
+        return partial, ""
+    if 1 < len(partial) <= MAX_AMBIGUOUS:
+        return partial, f"{len(partial)} coincidencias"
+    if len(partial) > MAX_AMBIGUOUS:
+        return [], f"{len(partial)} coincidencias, se omite (se mas especifico)"
+    return [], "no encontrado"
+
+
 def name_key(name: str) -> str:
     plain = unicodedata.normalize("NFKD", name).encode("ascii", "ignore").decode().lower()
     plain = QUALITY_RE.sub(" ", plain)
@@ -119,6 +156,19 @@ def filter_entries(entries: list[dict[str, Any]], spec: dict[str, Any]) -> tuple
     countries_in = [c.lower() for c in spec.get("include_countries", [])]
     countries_out = [c.lower() for c in spec.get("exclude_countries", [])]
     ids_in = {i.lower() for i in spec.get("include_ids", [])}
+    picks: list[str] = []
+    pick_order: dict[str, int] = {}
+    if spec.get("channels_file"):
+        picks = read_picks(Path(spec["channels_file"]))
+        for pick in picks:
+            found, warning = resolve_pick(pick, entries)
+            if warning:
+                log(f"  favorito {pick!r}: {warning}")
+            for entry in found:
+                cid = channel_id(entry).lower()
+                ids_in.add(cid)
+                pick_order.setdefault(cid, len(pick_order))
+        log(f"  favoritos: {len(picks)} lineas -> {len(pick_order)} canales")
     names_in = spec.get("include_name_regex", [])
     names_out = spec.get("exclude_name_regex", [])
     exceptions = spec.get("keep_name_exceptions", [])
@@ -130,7 +180,11 @@ def filter_entries(entries: list[dict[str, Any]], spec: dict[str, Any]) -> tuple
     kept: list[dict[str, Any]] = []
     stats = {"base": len(entries), "dropped_include": 0, "dropped_banner": 0, "dropped_group": 0, "dropped_country": 0, "dropped_name": 0, "dropped_limit": 0}
 
+    picks_mode = bool(spec.get("channels_file"))
     for entry in entries:
+        if picks_mode and channel_id(entry).lower() not in ids_in:
+            stats["dropped_include"] += 1
+            continue
         exempt = bool(exceptions) and _any_match(exceptions, entry)
         include_hits: list[bool] = []
         if groups_in:
@@ -163,6 +217,9 @@ def filter_entries(entries: list[dict[str, Any]], spec: dict[str, Any]) -> tuple
     if limit and len(kept) > limit:
         stats["dropped_limit"] = len(kept) - limit
         kept = kept[:limit]
+
+    if pick_order:
+        kept.sort(key=lambda e: pick_order.get(channel_id(e).lower(), len(pick_order)))
 
     if spec.get("dedupe_by_name"):
         seen: set[str] = set()
@@ -286,6 +343,7 @@ def main() -> int:
 
     out_dir = Path(args.out_dir).resolve()
     cache: dict[str, list[dict[str, Any]]] = {}
+    gate_cache: dict[str, set[str]] = {}
     failed = 0
 
     for spec in lists:
@@ -312,6 +370,21 @@ def main() -> int:
 
         if base not in cache:
             cache[base] = read_playlist(base_m3u)
+
+        def allowed_ids(list_name: str) -> set[str]:
+            if list_name in gate_cache:
+                return gate_cache[list_name]
+            target = next((s for s in lists if s.get("name") == list_name), None)
+            if target is None:
+                log(f"  aviso: only_if_in apunta a una lista inexistente: {list_name}")
+                gate_cache[list_name] = set()
+                return set()
+            target_base = target.get("base", "curated")
+            if target_base not in cache:
+                cache[target_base] = read_playlist(out_dir / BASE_LISTS[target_base][0])
+            selected, _ = filter_entries(cache[target_base], target)
+            gate_cache[list_name] = {channel_id(e).lower() for e in selected}
+            return gate_cache[list_name]
         kept, stats = filter_entries(cache[base], spec)
         log(
             f"{name} (base {base}): {stats['kept']}/{stats['base']} canales "
@@ -322,10 +395,20 @@ def main() -> int:
             for entry in kept[:10]:
                 log(f"    ej: {entry['name']} | {entry['attrs'].get('group-title','')} | {country(entry) or '??'}")
             continue
-        if not kept:
+        if not kept and not spec.get("allow_empty"):
             log(f"ERROR: {name} quedaria vacia; revisa los filtros")
             failed += 1
             continue
+        if not kept:
+            log(f"  {name}: lista vacia por ahora (allow_empty)")
+
+        gate = spec.get("only_if_in")
+        if gate:
+            allowed = allowed_ids(gate)
+            before = len(kept)
+            kept = [e for e in kept if channel_id(e).lower() in allowed]
+            if before != len(kept):
+                log(f"  solo-si-en {gate}: {before - len(kept)} descartados (no estan en esa lista)")
 
         epg_url = f"{public_base}/{name}_epg.xml.gz"
         m3u_path = out_dir / f"{name}.m3u8"

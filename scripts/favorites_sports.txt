@@ -1,0 +1,11 @@
+# MIS FAVORITOS DE DEPORTES - un canal por linea, en el orden que quieras.
+#
+# Solo entran canales que ya esten en my_deportes: si escribes uno que no es
+# deportivo, se descarta y se avisa en el log del build.
+# Mismo criterio de busqueda que favorites.txt (id, nombre exacto o coincidencia).
+#
+# Ejemplos (quita el # para activarlos):
+# TNA Wrestling
+# WWE HD
+# ESPN 2
+# DAZN 1

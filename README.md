@@ -29,6 +29,22 @@ Copia personal tipo *shadow* (no es un fork de GitHub) de las listas IPTV de [`l
   + EPG: `https://raw.githubusercontent.com/robert-flo/yoru/personal/my_deportes_epg.xml.gz`
 - **Infantil y juvenil** (46 canales, solo en español): `https://raw.githubusercontent.com/robert-flo/yoru/personal/my_infantil.m3u8`
   + EPG: `https://raw.githubusercontent.com/robert-flo/yoru/personal/my_infantil_epg.xml.gz`
+- **Favoritos** (empieza vacía): `https://raw.githubusercontent.com/robert-flo/yoru/personal/my_favorites.m3u8`
+  + EPG: `https://raw.githubusercontent.com/robert-flo/yoru/personal/my_favorites_epg.xml.gz`
+- **Favoritos deportes** (empieza vacía, solo canales de `my_deportes`): `https://raw.githubusercontent.com/robert-flo/yoru/personal/my_favorites_sports.m3u8`
+  + EPG: `https://raw.githubusercontent.com/robert-flo/yoru/personal/my_favorites_sports_epg.xml.gz`
+
+### Cómo añadir canales a tus favoritos
+
+Edita `scripts/favorites.txt` (o `scripts/favorites_sports.txt`) y escribe **un canal por línea**, en el orden en que quieras verlo:
+
+```
+TNA Wrestling
+Clan
+ESPN 2
+```
+
+No hace falta el nombre exacto ni el id: se busca por `tvg-id`, luego por nombre exacto y luego por coincidencia única. Si una línea coincide con varios canales entran todos (hasta 10); si coincide con más de 10 se omite y se avisa en el log. Las líneas con `#` son comentarios. Al guardar, la lista se regenera en la siguiente pasada diaria (07:30 UTC) o lanzando a mano el workflow *Refresh EPG*.
 
 ## Cómo usarla en una Smart TV (app IPTV Player)
 

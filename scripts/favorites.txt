@@ -1,0 +1,16 @@
+# MIS FAVORITOS - un canal por linea, en el orden que quieras verlo.
+#
+# Escribe el nombre tal como lo ves en la tele, o el id del canal si lo conoces.
+# No hace falta ser exacto: se busca por id, luego por nombre exacto y luego por
+# coincidencia unica. Si una linea coincide con varios canales, entran todos
+# (hasta 10); si coincide con mas de 10, se omite y se avisa en el log.
+#
+# Las lineas que empiezan por # son comentarios y se ignoran.
+# Tras guardar, la lista se regenera sola en la siguiente pasada diaria
+# (07:30 UTC) o lanzando a mano el workflow "Refresh EPG".
+#
+# Ejemplos (quita el # para activarlos):
+# ESPN 2
+# TNT Sports
+# Clan
+# La 1
