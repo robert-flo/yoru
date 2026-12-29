@@ -19,7 +19,14 @@ Copia personal tipo *shadow* (no es un fork de GitHub) de las listas IPTV de [`l
 - Playlist (M3U): `https://raw.githubusercontent.com/robert-flo/yoru/personal/curated_no_epg.m3u8`
 - Guía EPG: `https://raw.githubusercontent.com/robert-flo/yoru/personal/curated_no_epg_epg.xml.gz`
 
-> Mis listas derivadas se publicarán aquí en cuanto acordemos cuáles queremos (aún no hay ninguna).
+**Mis listas derivadas** (salen de la curada; la base no se toca):
+
+- **Sin adultos** (4.266 canales): `https://raw.githubusercontent.com/robert-flo/yoru/personal/my_sin_adultos.m3u8`
+  + EPG: `https://raw.githubusercontent.com/robert-flo/yoru/personal/my_sin_adultos_epg.xml.gz`
+- **Solo adultos** (18 canales): `https://raw.githubusercontent.com/robert-flo/yoru/personal/my_solo_adultos.m3u8`
+  + EPG: `https://raw.githubusercontent.com/robert-flo/yoru/personal/my_solo_adultos_epg.xml.gz`
+- **Deportes** (333 canales): `https://raw.githubusercontent.com/robert-flo/yoru/personal/my_deportes.m3u8`
+  + EPG: `https://raw.githubusercontent.com/robert-flo/yoru/personal/my_deportes_epg.xml.gz`
 
 ## Cómo usarla en una Smart TV (app IPTV Player)
 
@@ -45,10 +52,11 @@ Copia personal tipo *shadow* (no es un fork de GitHub) de las listas IPTV de [`l
 
 Las 4 listas base son **de solo lectura**: se reciben como vienen y no se filtran nunca. Mis listas se generan aparte, **siempre a partir de `curated.m3u8`**:
 
-- Definición: `scripts/lists.json`, clave `lists` (añadir una lista = añadir un objeto, sin tocar código). Ahora mismo está **vacía a propósito**: las listas se acordarán una a una.
+- Definición: `scripts/lists.json`, clave `lists` (añadir una lista = añadir un objeto, sin tocar código).
 - Generador: `scripts/build_lists.py` (lee la base, escribe `my_<nombre>.m3u8` + `my_<nombre>_epg.xml.gz`; el EPG se recorta del EPG base, sin descargar nada).
 - Prueba en local: `python3 scripts/build_lists.py --dry-run` (conteos y ejemplos, sin escribir) o `--only <nombre>`.
-- En `_examples` hay dos definiciones ya validadas (quitar India/Brasil y solo deportes) para copiar cuando las acordemos.
+- Los "banners" de la lista original (`##### ENGLISH #####`, `####### ADULT ... #######`) no son canales: se descartan por defecto (`keep_banners: true` para conservarlos).
+- `keep_name_exceptions` sirve para que un patrón no se lleve por delante canales legítimos (p. ej. *Adult Swim*, *Stingray Pop Adult*, *LA SEXTA*).
 
 Filtros disponibles por lista: `include_groups`, `exclude_groups`, `include_countries`, `exclude_countries` (sufijo del `tvg-id`, p. ej. `in`, `br`), `include_name_regex`, `exclude_name_regex`, `keep_unknown_country`, `max_channels`, y `match` (`any`/`all`) para unir reglas de inclusión.
 

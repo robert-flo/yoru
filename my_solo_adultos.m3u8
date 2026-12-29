@@ -1,0 +1,37 @@
+#EXTM3U x-tvg-url="https://raw.githubusercontent.com/robert-flo/yoru/personal/my_solo_adultos_epg.xml.gz" url-tvg="https://raw.githubusercontent.com/robert-flo/yoru/personal/my_solo_adultos_epg.xml.gz" tvg-url="https://raw.githubusercontent.com/robert-flo/yoru/personal/my_solo_adultos_epg.xml.gz"
+#EXTINF:-1 tvg-id="Brazzers.TV.HD.gr" tvg-name="Brazzers TV HD" tvg-logo="https://images-web.forthnet-be.cdn.united.cloud/8a397d12/2025/04/28/850e9700-822b-4c56-9cf7-cad245ddfc1f_xl.png" group-title="General",Brazzers TV HD
+http://200.115.120.1:8000/play/ca98/index.m3u8
+#EXTINF:-1 tvg-id="Hustler.TV.HD.be" tvg-name="Hustler TV HD" tvg-logo="http://dtil.tmsimg.com/assets/s99147_ll_h15_aa.png?w=360&h=270" group-title="General",Hustler TV HD
+http://200.115.120.1:8000/play/ca96/index.m3u8
+#EXTINF:-1 tvg-id="PLAYBOY..uy" tvg-name="PLAYBOY" group-title="General",PLAYBOY
+http://45.173.231.22:8000/play/a07z/index.m3u8
+#EXTINF:-1 tvg-id="Venus.TV.uk" tvg-name="Venus TV" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb3720.png" group-title="General",Venus TV
+http://138.59.227.20:8000/play/a0fc/index.m3u8
+#EXTINF:-1 tvg-id="dummy-15703" tvg-name="ADULT: EXTASY TV ᴿᴬᵂ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1WaeoTuEEfvpixPg1P7ZNnop1RikV6Nz_zn9PrwNJW1cYz_NMdd71ERqK&s=10?raw=true" group-title="General",ADULT: EXTASY TV ᴿᴬᵂ
+http://88.212.7.11/live/test_extasy_hd_hevc/playlist.m3u8
+#EXTINF:-1 tvg-id="Babes.TV.cz" tvg-name="Babes TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8wJ7DHQPtw2Dn8z0B93OB5z8n4j3YIVviCGB4M7jaFHNACJTSAPVQ0-qW&s=10" group-title="General",Babes TV
+http://88.212.7.11/live/test_basbes_hd_hevc/playlist.m3u8
+#EXTINF:-1 tvg-id="DORCEL.TV.ca2" tvg-name="DORCEL TV" tvg-logo="https://redlight.tv/wp-content/uploads/2021/08/dorcel-tv-1024x200.png?raw=true" group-title="General",DORCEL TV
+http://88.212.7.11/live/test_dorcel_hd_hevc/playlist.m3u8
+#EXTINF:-1 tvg-id="Eroxxx.HD.cz" tvg-name="Eroxxx HD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/6b/Eroxxx_HD_%282013%29.svg/revision/latest/scale-to-width-down/250?cb=20171210224500?raw=true" group-title="General",Eroxxx HD
+http://88.212.7.11/live/test_eroxxx_hd_hevc/playlist.m3u8
+#EXTINF:-1 tvg-id="Passion.XXX.cz" tvg-name="Passion XXX" tvg-logo="https://iptvx.one/picons/passionxxx.png" group-title="General",Passion XXX
+https://5f22d76e220e1.streamlock.net/canale9/canale9/playlist.m3u8
+#EXTINF:-1 tvg-id="Reality.Kings.TV.cz" tvg-name="Reality Kings TV" tvg-logo="https://www.goiptv.top/upload/REALITY-KINGS-TV-LOGO.png" group-title="General",Reality Kings TV
+http://88.212.7.11/live/test_realitykings_sd_hevc/playlist.m3u8
+#EXTINF:-1 tvg-id="dummy-15734" tvg-name="ADULT: FAP TV 4 ᴿᴬᵂ" tvg-logo="https://i.imgur.com/jZ7g58e.png" group-title="General",ADULT: FAP TV 4 ᴿᴬᵂ
+https://edge.enhdtv.com/faptv/index.m3u8
+#EXTINF:-1 tvg-id="dummy-15722" tvg-name="ADULT: LATINA TV ᴿᴬᵂ" tvg-logo="https://i0.wp.com/latinamedios.com/wp-content/uploads/2023/03/LOGO-LATINA-TV-H-500.png?w=500&ssl=1" group-title="General",ADULT: LATINA TV ᴿᴬᵂ
+https://streamtv.latinamedios.com:3413/live/latinatvlive.m3u8
+#EXTINF:-1 tvg-id="Music.Box.Sexy.cz" tvg-name="Music Box Sexy" tvg-logo="https://musicboxsexy.com/music_box_sexy_logo.png" group-title="Music",Music Box Sexy
+http://88.212.15.50/live/mb_sexy/index.m3u8
+#EXTINF:-1 tvg-id="Brazzers.TV.Europe.cz" tvg-name="Brazzers TV Europe" tvg-logo="https://www.sms.cz/kategorie/televize/bmp/loga/velka/brazzers.png" group-title="General",Brazzers TV Europe
+http://stream.mcquack.net/53/index.m3u8
+#EXTINF:-1 tvg-id="Playboy.TV.Europe.nl" tvg-name="Playboy TV Europe" tvg-logo="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/intent/NL_000217_019123/channelLogo?type=channel" group-title="General",Playboy TV Europe
+http://stream.mcquack.net/290/index.m3u8
+#EXTINF:-1 tvg-id="Playboy.HD.us2" tvg-name="Playboy HD" tvg-logo="http://dtil.tmsimg.com/assets/s50404_ll_h15_aa.png?w=360&h=270" group-title="General",Playboy HD
+http://38.199.5.160:8000/play/a0bp/index.m3u8
+#EXTINF:-1 tvg-id="SEXTREME..uy" tvg-name="SEXTREME" tvg-logo="http://resources.nuevosiglo.com.uy/reportv/img/senales/3293.svg" group-title="General",SEXTREME
+http://38.199.5.160:8000/play/a0c7/index.m3u8
+#EXTINF:-1 tvg-id="VENUS..uy" tvg-name="VENUS" group-title="General",VENUS
+http://45.188.229.33:8000/play/a1k2/index.m3u8

@@ -20,6 +20,7 @@ from typing import Any
 ATTR_RE = re.compile(r'([\w-]+)="([^"]*)"')
 COUNTRY_RE = re.compile(r"\.([A-Za-z]{2,3})(?:\d+|@[A-Za-z0-9]+)?$")
 NAME_RE = re.compile(r"^[a-z0-9][a-z0-9_-]*$")
+BANNER_RE = re.compile(r"^\s*(?:[#*=~_-]\s*){2,}")
 
 BASE_LISTS: dict[str, tuple[str, str]] = {
     "curated": ("curated.m3u8", "curated_epg.xml.gz"),
@@ -76,27 +77,30 @@ def filter_entries(entries: list[dict[str, Any]], spec: dict[str, Any]) -> tuple
     countries_out = [c.lower() for c in spec.get("exclude_countries", [])]
     names_in = spec.get("include_name_regex", [])
     names_out = spec.get("exclude_name_regex", [])
+    exceptions = spec.get("keep_name_exceptions", [])
     keep_unknown = bool(spec.get("keep_unknown_country", True))
+    keep_banners = bool(spec.get("keep_banners", False))
     mode = spec.get("match", "any")
     limit = int(spec.get("max_channels", 0) or 0)
 
-    include_rules = []
-    if groups_in:
-        include_rules.append(lambda e: (e["attrs"].get("group-title") or "").lower() in groups_in)
-    if countries_in:
-        include_rules.append(lambda e: country(e) in countries_in)
-    if names_in:
-        include_rules.append(lambda e: _any_match(names_in, e))
-
     kept: list[dict[str, Any]] = []
-    stats = {"base": len(entries), "dropped_include": 0, "dropped_group": 0, "dropped_country": 0, "dropped_name": 0, "dropped_limit": 0}
+    stats = {"base": len(entries), "dropped_include": 0, "dropped_banner": 0, "dropped_group": 0, "dropped_country": 0, "dropped_name": 0, "dropped_limit": 0}
 
     for entry in entries:
-        if include_rules:
-            hits = [rule(entry) for rule in include_rules]
-            if not (any(hits) if mode == "any" else all(hits)):
-                stats["dropped_include"] += 1
-                continue
+        exempt = bool(exceptions) and _any_match(exceptions, entry)
+        include_hits: list[bool] = []
+        if groups_in:
+            include_hits.append((entry["attrs"].get("group-title") or "").lower() in groups_in)
+        if countries_in:
+            include_hits.append(country(entry) in countries_in)
+        if names_in:
+            include_hits.append(False if exempt else _any_match(names_in, entry))
+        if include_hits and not (any(include_hits) if mode == "any" else all(include_hits)):
+            stats["dropped_include"] += 1
+            continue
+        if not keep_banners and BANNER_RE.match(entry["name"]):
+            stats["dropped_banner"] += 1
+            continue
         if groups_out and (entry["attrs"].get("group-title") or "").lower() in groups_out:
             stats["dropped_group"] += 1
             continue
@@ -105,7 +109,7 @@ def filter_entries(entries: list[dict[str, Any]], spec: dict[str, Any]) -> tuple
             if cc in countries_out or (cc is None and not keep_unknown):
                 stats["dropped_country"] += 1
                 continue
-        if names_out and _any_match(names_out, entry):
+        if names_out and not exempt and _any_match(names_out, entry):
             stats["dropped_name"] += 1
             continue
         kept.append(entry)
@@ -246,7 +250,7 @@ def main() -> int:
         kept, stats = filter_entries(cache[base], spec)
         log(
             f"{name} (base {base}): {stats['kept']}/{stats['base']} canales "
-            f"[incl:{stats['dropped_include']} grupo:{stats['dropped_group']} "
+            f"[incl:{stats['dropped_include']} banner:{stats['dropped_banner']} grupo:{stats['dropped_group']} "
             f"pais:{stats['dropped_country']} nombre:{stats['dropped_name']} limite:{stats['dropped_limit']}]"
         )
         if args.dry_run:

@@ -1,12 +1,35 @@
 {
   "public_base": "https://raw.githubusercontent.com/robert-flo/yoru/personal",
-  "lists": [],
-
-  "_examples": [
+  "lists": [
     {
-      "name": "my_sin_in_br",
+      "name": "my_sin_adultos",
       "base": "curated",
-      "exclude_countries": ["in", "br"]
+      "exclude_name_regex": [
+        "\\badult", "\\bxxx\\b", "brazzers", "playboy", "penthouse", "hustler",
+        "dorcel", "eroxxx", "sextreme", "reality kings", "babes tv",
+        "passion xxx", "extasy", "fap tv", "porn", "erotic", "erótic",
+        "redlight", "vivid", "evil angel", "mofos", "bellesa", "milf",
+        "x-mo", "xtsy", "daring", "taboo", "sexy", "\\bvenus\\b", "\\bsex\\b"
+      ],
+      "keep_name_exceptions": [
+        "adult ?swim", "stingray", "pop adult", "hot bench", "hot ones",
+        "la sexta", "sky news extra", "sctv", "oxygen"
+      ]
+    },
+    {
+      "name": "my_solo_adultos",
+      "base": "curated",
+      "include_name_regex": [
+        "\\badult", "\\bxxx\\b", "brazzers", "playboy", "penthouse", "hustler",
+        "dorcel", "eroxxx", "sextreme", "reality kings", "babes tv",
+        "passion xxx", "extasy", "fap tv", "porn", "erotic", "erótic",
+        "redlight", "vivid", "evil angel", "mofos", "bellesa", "milf",
+        "x-mo", "xtsy", "daring", "taboo", "sexy", "\\bvenus\\b", "\\bsex\\b"
+      ],
+      "keep_name_exceptions": [
+        "adult ?swim", "stingray", "pop adult", "hot bench", "hot ones",
+        "la sexta", "sky news extra", "sctv", "oxygen"
+      ]
     },
     {
       "name": "my_deportes",
@@ -14,15 +37,39 @@
       "match": "any",
       "include_groups": ["Sports"],
       "include_name_regex": [
-        "espn", "dazn", "fox sports", "tudn", "\\btyc\\b", "directv sports",
-        "dsports", "bein", "sky sports", "eurosport", "gol ?tv", "gol play",
-        "tnt sports", "movistar deportes", "laliga", "la liga",
-        "premier league", "champions league", "\\bnba\\b", "\\bnfl\\b",
-        "\\bmlb\\b", "\\bnhl\\b", "\\bufc\\b", "\\bwwe\\b", "formula 1",
-        "\\bf1\\b", "motogp", "win sports", "\\bcombate\\b", "futbol",
-        "fútbol", "deportes", "\\bdeporte\\b", "\\bsport\\b", "sports"
+        "espn", "dazn", "fox sport", "fox deportes", "\\bbein\\b", "bein sport",
+        "\\btyc\\b", "tudn", "dsports", "directv sport", "sky sport",
+        "eurosport", "sportv", "sport ?tv", "sport ?\\d", "\\bsports?\\b",
+        "sportitalia", "supersport", "setanta", "arena sport", "go3 sport",
+        "\\bdeportes?\\b", "deportivo", "teledeporte", "movistar deportes",
+        "movistar la liga", "laliga", "la liga", "liga campeones",
+        "champions league", "premier league", "uefa", "\\bcopa\\b", "mundial",
+        "\\bfifa\\b", "\\bnba\\b", "\\bnfl\\b", "\\bmlb\\b", "\\bnhl\\b",
+        "\\bwnba\\b", "\\bufc\\b", "\\bwwe\\b", "tna wrestling", "\\bboxing\\b",
+        "\\bfight", "combate", "motogp", "formula ?1", "\\bf1\\b", "nascar",
+        "\\brally\\b", "mxgp", "nhra", "indycar", "dakar", "\\bgolf",
+        "\\btennis", "\\brugby", "\\bcricket", "\\bppv\\b", "eventos",
+        "cluber event", "live events", "event streaming", "\\bpga\\b",
+        "\\bpbr\\b", "bassmaster", "equidia", "sky racing", "horse tv",
+        "win sports", "tigo sports", "claro sports", "aym sports",
+        "tvc deportes", "depor ?tv", "gol ?tv", "gol play", "golazo",
+        "real madrid tv", "milan tv", "\\bmutv\\b", "futbol", "fútbol",
+        "\\bfootball\\b", "soccer", "monster jam", "red bull", "fuel tv",
+        "fightbox", "kozoom", "\\bxfc\\b", "\\bpfl\\b", "bellator",
+        "strongman", "olympic", "\\bolimp", "eurovision sport", "slopes",
+        "willow sports", "\\bbilliard\\b", "bowling", "swerve combat",
+        "\\bfite\\b", "floracing", "flohockey", "pac-12", "sportsgrid",
+        "hbcugo", "marquee sports", "nbc sports", "cbs sports", "draftkings",
+        "\\bfanduel\\b", "sport expressen", "m4sport", "talksport",
+        "\\bliga\\b", "\\bequipe\\b", "ncaa", "\\bmls\\b",
+        "libertadores", "sudamericana", "concacaf"
       ],
-      "exclude_name_regex": ["motor ?trend", "motorvision", "adult swim"]
+      "exclude_name_regex": [
+        "filmbox", "music box", "premiere", "golden premier", "multipremier",
+        "cine premiere", "asianbox", "docubox", "funbox", "tune box",
+        "\\badult", "xxx", "playboy", "brazzers", "hustler", "\\bvenus\\b",
+        "stingray", "247box"
+      ]
     }
   ]
 }
