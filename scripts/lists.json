@@ -59,12 +59,13 @@
         "\\bfootball\\b", "soccer", "monster jam", "red bull", "fuel tv",
         "fightbox", "kozoom", "\\bxfc\\b", "\\bpfl\\b", "bellator",
         "strongman", "olympic", "\\bolimp", "eurovision sport", "slopes",
-        "willow sports", "\\bbilliard\\b", "bowling", "swerve combat",
+        "willow sports", "\\bbilliards?\\b", "bowling", "swerve combat",
         "\\bfite\\b", "floracing", "flohockey", "pac-12", "sportsgrid",
         "hbcugo", "marquee sports", "nbc sports", "cbs sports", "draftkings",
         "\\bfanduel\\b", "sport expressen", "m4sport", "talksport",
         "\\bliga\\b", "\\bequipe\\b", "ncaa", "\\bmls\\b",
-        "libertadores", "sudamericana", "concacaf"
+        "libertadores", "sudamericana", "concacaf", "\\brfef\\b",
+        "teleformula", "\\baew\\b"
       ],
       "exclude_name_regex": [
         "filmbox", "music box", "premiere", "golden premier", "multipremier",

@@ -127,6 +127,8 @@ https://tvr-sport.lg.mncdn.com/tvrsport/smil:tvrsport.smil/playlist.m3u8
 https://securestream10.champds.com/LIVE/YumaCoAZLIVE/YumaCoAZLIVE.m3u8
 #EXTINF:-1 tvg-id="73" tvg-name="M LIGA CAMPEONES 8" tvg-logo="https://i.imgur.com/QsFBCWv.png" group-title="Politics",M LIGA CAMPEONES 8
 https://livestream.telvue.com/yumaaz2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="17" tvg-name="MOVISTAR 1º RFEF" tvg-logo="https://i.imgur.com/wlYUEYc.png" group-title="Politics",MOVISTAR 1º RFEF
+https://livestream.telvue.com/cmap1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="98" tvg-name="TELEDEPORTE" tvg-logo="https://i.imgur.com/LGs524I.png" group-title="Politics",TELEDEPORTE
 https://cdn3.wowza.com/5/djRwZmQvTEJidmZD/cityftmyers/G2083_002/playlist.m3u8
 #EXTINF:-1 tvg-id="341" tvg-name="|IT| SKY SPORT 258 SD" tvg-logo="https://i.imgur.com/L0vaDea.png" group-title="Politics",|IT| SKY SPORT 258 SD
@@ -491,6 +493,8 @@ https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_live/live.livx/play
 http://media4.tripsmarter.com:1935/LiveTV/NOTVHD/playlist.m3u8
 #EXTINF:-1 tvg-id="90" tvg-name="DAZN MOTOGP" tvg-logo="https://i.imgur.com/UGnm1jd.png" group-title="General",DAZN MOTOGP
 https://ms2.mx-cd.net/dtv-02/260-2403096/Regio90TV.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="TeleFormula.mx" tvg-name="MX - TeleFormula" tvg-logo="https://i.imgur.com/y0a0xwY.png" group-title="General",MX - TeleFormula
+https://mdstrm.com/live-stream-playlist/62f2c855f7981b5a5a2d8763.m3u8
 #EXTINF:-1 tvg-id="dummy-1133621" tvg-name="Rugbypass Tv" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:UK/Prime%20Video.png?raw=true" group-title="General",Rugbypass Tv
 https://jmp2.uk/plu-66f137cb483d460008ece053.m3u8
 #EXTINF:-1 tvg-id="tnawrestlingchannel.us" tvg-name="TNA Wrestling Channel" tvg-logo="https://provider-static.plex.tv/epg/cms/production/5d4f68c3-82af-45e7-b2c4-39aff69f3ce0/TNAWrestling_Plex_LogoforDarkBG_1500x1000_-_Alex_TushinghamRDX.png" group-title="General",TNA Wrestling Channel
@@ -499,6 +503,8 @@ https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae0
 https://cdn15.live-tv.cloud/ua_infinitas_tv/islandiya-abr/playlist.m3u8
 #EXTINF:-1 tvg-id="WomensSportsNetwork.us" tvg-name="US-P| The Women's Sports Network FHD" tvg-logo="https://i.imgur.com/rhIwUcQ.png" group-title="Sports",US-P| The Women's Sports Network FHD
 https://d39accvx65hq9o.cloudfront.net/Womens_Sports_Network.m3u8
+#EXTINF:-1 tvg-id="plex.tv.World.Billiards.TV.plex" tvg-name="World Billiards TV" tvg-logo="https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork/80af06f2-a12e-4406-bd13-b932fd69fffe-width200-quality90.png" group-title="General",World Billiards TV
+https://9a81dd4ee3884d0dbcacafaf0d81327a.mediatailor.us-east-1.amazonaws.com/v1/master/04fd913bb278d8775298c26fdca9d9841f37601f/RakutenTV-eu_BilliardsTV/playlist.m3u8
 #EXTINF:-1 tvg-id="dummy-892723" tvg-name="- NO EVENT STREAMING - | 8K EXCLUSIVE | UK: RALLY PPV 2" tvg-logo="https://i.postimg.cc/85c4pnNM/06ae247a-ea2c-4868-8aaa-2f1a2b0c9ccb.jpg" group-title="General",- NO EVENT STREAMING - | 8K EXCLUSIVE | UK: RALLY PPV 2
 https://dms.redbull.tv/v5/destination/rallytv/07f960dc-fd36-466c-971f-64a597518b83/personal_computer/http/us/es_US/playlist.m3u8
 #EXTINF:-1 tvg-id="AMERICA.SPORTS.uy" tvg-name="AMERICA SPORTS" tvg-logo="https://cdn.mitvstatic.com/channels/ar_america-sports_m.png" group-title="Sports",AMERICA SPORTS
@@ -665,3 +671,5 @@ https://jmp2.uk/rok-82bd10ceb52152a7adb6bdc5d776e794.m3u8
 https://jmp2.uk/rok-62f1cd0d4c395a2a8ab72cff688666a0.m3u8
 #EXTINF:-1 tvg-id="SwerveCombat.us" tvg-name="US - Swerve Combat" tvg-logo="https://iptv-epg.org/images/RbMFFeMtFeFRutXx7ozQwXv18pA5kGjSOPtoxOJHID5SlRbB1F6H7VscEcGHV0arcGbBEYzaAuK5mYj8p5IWJ80JOea3ACBR6U6PRxVQe5nVDA" group-title="Sports",US - Swerve Combat
 https://jmp2.uk/rok-8c48bcf59acd57779977b83a41fac919.m3u8
+#EXTINF:-1 tvg-id="WatchAEW.us" tvg-name="US - Watch AEW" tvg-logo="https://iptv-epg.org/images/OgbKP79xvryQlSGmpF-lZSF9ZYHJlXu4KpJt7sO4WZPFnySgX07XN5o3skDf-gwVvpGuild-D18krwKj2lvZ7J-BNR7H_vK_8425CGa0" group-title="General",US - Watch AEW
+https://jmp2.uk/rok-8346c21c4b5b032cca68a74933e7642b.m3u8
