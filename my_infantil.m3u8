@@ -1,0 +1,75 @@
+#EXTM3U x-tvg-url="https://raw.githubusercontent.com/robert-flo/yoru/personal/my_infantil_epg.xml.gz" url-tvg="https://raw.githubusercontent.com/robert-flo/yoru/personal/my_infantil_epg.xml.gz" tvg-url="https://raw.githubusercontent.com/robert-flo/yoru/personal/my_infantil_epg.xml.gz"
+#EXTINF:-1 tvg-id="clan.mx" tvg-name="CLAN" tvg-logo="https://logo.m3uassets.com/clan.png" group-title="Infantil",CLAN
+http://38.224.231.176:8000/play/a0c8/index.m3u8
+#EXTINF:-1 tvg-id="nickjr.mx" tvg-name="Nick Jr" tvg-logo="http://picons.cmshulk.com/picons/1547266.png" group-title="Infantil",Nick Jr
+http://138.59.227.20:8000/play/a07s/index.m3u8
+#EXTINF:-1 tvg-id="pakapaka.ar" tvg-name="Pakapaka" tvg-logo="https://photo-tmdb.com/stalker_portal/misc/logos/320/8600.jpg?16955" group-title="Infantil",Pakapaka
+http://45.179.152.42:8000/play/a035
+#EXTINF:-1 tvg-id="PLIM.PLIM.uy" tvg-name="PLIM PLIM" tvg-logo="https://www.reportv.com.ar/buscador/img/Logos/26835698.jpg" group-title="Infantil",PLIM PLIM
+http://38.210.105.10:8000/play/a0ga/index.m3u8
+#EXTINF:-1 tvg-id="DISNEY.HD..uy" tvg-name="DISNEY HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" group-title="Infantil",DISNEY HD
+http://45.185.163.75:8000/play/a016/index.m3u8
+#EXTINF:-1 tvg-id="cateleninos.latino" tvg-name="CA Teleninos" tvg-logo="https://i.imgur.com/LCiYFrh.jpg" group-title="Infantil",CA Teleninos
+https://627bb251f23c7.streamlock.net:444/TopRadioTV/TopRadioTV/playlist.m3u8
+#EXTINF:-1 tvg-id="6759ee82bd523200083b4f0f" tvg-name="Avatar: La Leyenda de Aang" tvg-logo="https://images.pluto.tv/channels/6759ee82bd523200083b4f0f/colorLogoPNG.png" group-title="Infantil",Avatar: La Leyenda de Aang
+https://jmp2.uk/plu-6759ee82bd523200083b4f0f.m3u8
+#EXTINF:-1 tvg-id="6254598f5083f800076d8563" tvg-name="Bob Esponja Pantalones Cuadrados" tvg-logo="https://images.pluto.tv/channels/6254598f5083f800076d8563/colorLogoPNG_1781042617821.png" group-title="Infantil",Bob Esponja Pantalones Cuadrados
+https://jmp2.uk/plu-6254598f5083f800076d8563.m3u8
+#EXTINF:-1 tvg-id="Canal.Disney.Channel.(Argentina).ar" tvg-name="Canal Disney Channel (Argentina)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/f/f0/DISNEYCHANNEL-2025.svg/revision/latest/scale-to-width-down/300?cb=20260825140626" group-title="Infantil",Canal Disney Channel (Argentina)
+http://181.78.8.199:8000/play/a0dn/index.m3u8
+#EXTINF:-1 tvg-id="Canal.Disney.Junior.(Argentina).ar" tvg-name="Canal Disney Junior (Argentina)" tvg-logo="https://cdn.mos.cms.futurecdn.net/LKn9NBFzJdxvA2d4vVwqFd.jpg" group-title="Infantil",Canal Disney Junior (Argentina)
+http://190.14.10.19:16000/play/a02d/index.m3u8
+#EXTINF:-1 tvg-id="Pakapaka.ar@SD" tvg-name="Canal Pakapaka" tvg-logo="https://i.imgur.com/GJbRWwH.png" group-title="Infantil",Canal Pakapaka
+http://138.59.227.20:8000/play/a05t/index.m3u8
+#EXTINF:-1 tvg-id="4196" tvg-name="CARTOONITO" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png" group-title="Infantil",CARTOONITO
+http://45.173.12.70:8000/play/a0hh
+#EXTINF:-1 tvg-id="Disney.Channel.co" tvg-name="Disney Channel" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/world-latin-america/disney-channel-lam.png" group-title="Infantil",Disney Channel
+http://179.1.110.145:9000/play/a05y/index.m3u8
+#EXTINF:-1 tvg-id="610c09219fc0430007a3fce6" tvg-name="ES - Rugrats HD" tvg-logo="https://images.pluto.tv/channels/610c09219fc0430007a3fce6/colorLogoPNG.png" group-title="Infantil",ES - Rugrats HD
+https://jmp2.uk/plu-610c09219fc0430007a3fce6.m3u8
+#EXTINF:-1 tvg-id="63dd5d7a4e83e700088fbca8" tvg-name="Las Tortugas Ninja" tvg-logo="https://images.pluto.tv/channels/63dd5d7a4e83e700088fbca8/colorLogoPNG.png" group-title="Infantil",Las Tortugas Ninja
+https://jmp2.uk/plu-63dd5d7a4e83e700088fbca8.m3u8
+#EXTINF:-1 tvg-id="68a3a97fd8f7693ae3f8575f" tvg-name="Los Pitufos" tvg-logo="https://images.pluto.tv/channels/68a3a97fd8f7693ae3f8575f/colorLogoPNG.png" group-title="Infantil",Los Pitufos
+https://jmp2.uk/plu-68a3a97fd8f7693ae3f8575f.m3u8
+#EXTINF:-1 tvg-id="6824cda00101510f9eeaa011" tvg-name="Nickelodeon Clásico" tvg-logo="https://images.pluto.tv/channels/5ddd7c348520b40009c347e2/colorLogoPNG_1750157294622.png" group-title="Infantil",Nickelodeon Clásico
+https://jmp2.uk/plu-6824cda00101510f9eeaa011.m3u8
+#EXTINF:-1 tvg-id="645952687cb4b100084ed52e" tvg-name="Nickelodeon Toons" tvg-logo="https://images.pluto.tv/channels/645951c0e94c38000802d2cb/colorLogoPNG_1767888119852.png" group-title="Infantil",Nickelodeon Toons
+https://jmp2.uk/plu-645952687cb4b100084ed52e.m3u8
+#EXTINF:-1 tvg-id="4202" tvg-name="TOONCAST" tvg-logo="https://i.imgur.com/3yXRbQy.png" group-title="Infantil",TOONCAST
+http://45.134.141.161:2200/ARG/Tooncast/index.m3u8
+#EXTINF:-1 tvg-id="BobEsponja.ar" tvg-name="Bob Esponja" tvg-logo="https://images.pluto.tv/channels/5f1aca0b4e448e00075e7c5e/colorLogoPNG.png" group-title="Infantil",Bob Esponja
+https://jmp2.uk/plu-5f1aca0b4e448e00075e7c5e.m3u8
+#EXTINF:-1 tvg-id="5f4d3d06fb60d8000781fce8" tvg-name="El Reino Infantil" tvg-logo="https://i.imgur.com/oAygpDw.png" group-title="Infantil",El Reino Infantil
+https://www.khuwemultimedia.com/hls/reinoinfantiltv/reinoinfantiltv.m3u8
+#EXTINF:-1 tvg-id="Boing.es" tvg-name="ES - Boing" tvg-logo="https://i.imgur.com/nUYuCAP.png" group-title="Infantil",ES - Boing
+http://90.170.214.40:9700/stream/avatel/boing/master.m3u8
+#EXTINF:-1 tvg-id="Nickelodeon.es" tvg-name="ES - Nickelodeon" tvg-logo="https://i.imgur.com/E84jnP8.png" group-title="Infantil",ES - Nickelodeon
+http://90.170.214.40:9700/stream/avatel/nickelodeonhd/master.m3u8
+#EXTINF:-1 tvg-id="nick.ar" tvg-name="Nick" tvg-logo="https://i.imgur.com/E84jnP8.png" group-title="Infantil",Nick
+https://stream8.cinerama.uz/1500/playlist.m3u8
+#EXTINF:-1 tvg-id="NICKELODEON..uy" tvg-name="NICKELODEON" tvg-logo="https://i.imgur.com/E84jnP8.png" group-title="Infantil",NICKELODEON
+http://85.237.89.159:3342/ar-s/Nickelodeon/index.m3u8
+#EXTINF:-1 tvg-id="PlutoTVJunior.us@LatAm" tvg-name="Pluto TV Junior" tvg-logo="https://images.pluto.tv/channels/5f12141b146d760007934ea7/colorLogoPNG.png" group-title="Infantil",Pluto TV Junior
+https://jmp2.uk/plu-5f12141b146d760007934ea7.m3u8
+#EXTINF:-1 tvg-id="PlutoTVKids.us@LatAm" tvg-name="Pluto TV Kids" tvg-logo="https://images.pluto.tv/channels/5f1214a637c6fd00079c652f/colorLogoPNG.png" group-title="Infantil",Pluto TV Kids
+https://jmp2.uk/plu-5dd6dae8ce788b0009eaf77b.m3u8
+#EXTINF:-1 tvg-id="5ea7215005d66d0007e8128a" tvg-name="Rugrats" tvg-logo="https://images.pluto.tv/channels/5ea7215005d66d0007e8128a/colorLogoPNG.png" group-title="Infantil",Rugrats
+https://jmp2.uk/plu-5ea7215005d66d0007e8128a.m3u8
+#EXTINF:-1 tvg-id="4203" tvg-name="ZOOMOO" tvg-logo="https://i.imgur.com/ciTJrnl.png" group-title="Infantil",ZOOMOO
+https://zoomoo-samsungau.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="ElReinoInfantil.pluto" tvg-name="PLUTO - El Reino Infantil" tvg-logo="https://i.imgur.com/u7DOoBK.png" group-title="Infantil",PLUTO - El Reino Infantil
+https://jmp2.uk/plu-6523f672a6c38300088cb807.m3u8
+#EXTINF:-1 tvg-id="4197" tvg-name="DISCOVERY KIDS" tvg-logo="https://emby.tmsimg.com/assets/s18650_ll_h15_ab.png" group-title="Infantil",DISCOVERY KIDS
+http://158.172.155.130:8000/play/a0aa/index.m3u8
+#EXTINF:-1 tvg-id="disneyjunior.mx" tvg-name="Disney Junior" tvg-logo="https://logo.m3uassets.com/disneyjr.png" group-title="Infantil",Disney Junior
+http://158.172.155.130:8000/play/a0dh/index.m3u8
+#EXTINF:-1 tvg-id="Canal.Tooncast.sv" tvg-name="Canal Tooncast" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/tooncast-mediano.png" group-title="Infantil",Canal Tooncast
+http://45.5.118.152:8000/play/a048/index.m3u8
+#EXTINF:-1 tvg-id="DISNEY.JR..uy" tvg-name="DISNEY JR" group-title="Infantil",DISNEY JR
+http://45.182.22.53:8000/play/a082/index.m3u8
+#EXTINF:-1 tvg-id="Nick.Junior.es" tvg-name="Nick Junior" group-title="Infantil",Nick Junior
+http://186.33.57.100:8000/play/a1fs/index.m3u8
+#EXTINF:-1 tvg-id="plex.tv.Pitufo.TV.plex" tvg-name="Pitufo TV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/310185f3-83e1-4823-922e-2548b70a3656/pitufotv_2000x3000_-_Jordan_Warkolrdx.jpg" group-title="Infantil",Pitufo TV
+https://jmp2.uk/rok-2bc36154da3310eaa692d0ea141ef8e0.m3u8
+#EXTINF:-1 tvg-id="Canal.Semillitas.sv" tvg-name="Canal Semillitas" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/semillitas-mediano.png" group-title="Infantil",Canal Semillitas
+http://45.5.117.99:8000/play/a0g3/index.m3u8

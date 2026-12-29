@@ -13,6 +13,7 @@ import gzip
 import json
 import re
 import sys
+import unicodedata
 import xml.etree.ElementTree as ET
 from pathlib import Path
 from typing import Any
@@ -21,6 +22,7 @@ ATTR_RE = re.compile(r'([\w-]+)="([^"]*)"')
 COUNTRY_RE = re.compile(r"\.([A-Za-z]{2,3})(?:\d+|@[A-Za-z0-9]+)?$")
 NAME_RE = re.compile(r"^[a-z0-9][a-z0-9_-]*$")
 BANNER_RE = re.compile(r"^\s*(?:[#*=~_-]\s*){2,}")
+QUALITY_RE = re.compile(r"\b(?:hd|fhd|sd|uhd|4k)\b", re.IGNORECASE)
 LOGO_BAD_RE = re.compile(r'[<>"]| 1x,| 2x')
 KEEP_ATTRS = {"group-title", "catchup", "catchup-source", "catchup-days", "radio", "tvg-shift"}
 ATTR_ORDER = ("tvg-id", "tvg-name", "tvg-logo", "group-title")
@@ -93,6 +95,12 @@ def channel_id(entry: dict[str, Any]) -> str:
     return (entry["attrs"].get("tvg-id") or "").strip()
 
 
+def name_key(name: str) -> str:
+    plain = unicodedata.normalize("NFKD", name).encode("ascii", "ignore").decode().lower()
+    plain = QUALITY_RE.sub(" ", plain)
+    return " ".join(re.sub(r"[^a-z0-9]+", " ", plain).split())
+
+
 def country(entry: dict[str, Any]) -> str | None:
     match = COUNTRY_RE.search(channel_id(entry))
     return match.group(1).lower() if match else None
@@ -110,6 +118,7 @@ def filter_entries(entries: list[dict[str, Any]], spec: dict[str, Any]) -> tuple
     groups_out = [g.lower() for g in spec.get("exclude_groups", [])]
     countries_in = [c.lower() for c in spec.get("include_countries", [])]
     countries_out = [c.lower() for c in spec.get("exclude_countries", [])]
+    ids_in = {i.lower() for i in spec.get("include_ids", [])}
     names_in = spec.get("include_name_regex", [])
     names_out = spec.get("exclude_name_regex", [])
     exceptions = spec.get("keep_name_exceptions", [])
@@ -128,6 +137,8 @@ def filter_entries(entries: list[dict[str, Any]], spec: dict[str, Any]) -> tuple
             include_hits.append((entry["attrs"].get("group-title") or "").lower() in groups_in)
         if countries_in:
             include_hits.append(country(entry) in countries_in)
+        if ids_in:
+            include_hits.append(channel_id(entry).lower() in ids_in)
         if names_in:
             include_hits.append(False if exempt else _any_match(names_in, entry))
         if include_hits and not (any(include_hits) if mode == "any" else all(include_hits)):
@@ -153,16 +164,35 @@ def filter_entries(entries: list[dict[str, Any]], spec: dict[str, Any]) -> tuple
         stats["dropped_limit"] = len(kept) - limit
         kept = kept[:limit]
 
+    if spec.get("dedupe_by_name"):
+        seen: set[str] = set()
+        unique: list[dict[str, Any]] = []
+        for entry in kept:
+            key = name_key(entry["name"])
+            if key and key in seen:
+                stats["dropped_dup"] = stats.get("dropped_dup", 0) + 1
+                continue
+            seen.add(key)
+            unique.append(entry)
+        kept = unique
+
     stats["kept"] = len(kept)
     return kept, stats
 
 
-def write_playlist(path: Path, entries: list[dict[str, Any]], epg_url: str) -> None:
+def retag_group(extinf: str, group_title: str) -> str:
+    if 'group-title="' in extinf:
+        return re.sub(r'group-title="[^"]*"', f'group-title="{group_title}"', extinf, count=1)
+    return extinf.replace("#EXTINF:-1", f'#EXTINF:-1 group-title="{group_title}"', 1)
+
+
+def write_playlist(path: Path, entries: list[dict[str, Any]], epg_url: str, group_title: str = "") -> None:
     tmp = path.with_name(path.name + ".tmp")
     with tmp.open("w", encoding="utf-8", newline="\n") as fh:
         fh.write(f'#EXTM3U x-tvg-url="{epg_url}" url-tvg="{epg_url}" tvg-url="{epg_url}"\n')
         for entry in entries:
-            fh.write(entry["extinf"].rstrip("\r\n") + "\n")
+            extinf = retag_group(entry["extinf"], group_title) if group_title else entry["extinf"]
+            fh.write(extinf.rstrip("\r\n") + "\n")
             fh.write(entry["url"] + "\n")
     tmp.replace(path)
 
@@ -300,7 +330,7 @@ def main() -> int:
         epg_url = f"{public_base}/{name}_epg.xml.gz"
         m3u_path = out_dir / f"{name}.m3u8"
         epg_path = out_dir / f"{name}_epg.xml"
-        write_playlist(m3u_path, kept, epg_url)
+        write_playlist(m3u_path, kept, epg_url, str(spec.get("group_title", "")))
         info = write_epg(epg_path, kept, base_epg, bool(spec.get("keep_plain_xml", False)))
         log(f"  -> {m3u_path.name} ({len(kept)} canales), {name}_epg.xml.gz ({info['channels']} canales, {info['programmes']} programas)")
         if args.verify:
