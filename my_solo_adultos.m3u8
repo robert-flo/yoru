@@ -25,6 +25,10 @@ http://88.212.7.11/live/test_leo_hd_hevc/playlist.m3u8
 https://5f22d76e220e1.streamlock.net/canale9/canale9/playlist.m3u8
 #EXTINF:-1 tvg-id="Reality.Kings.TV.cz" tvg-name="Reality Kings TV" tvg-logo="https://www.goiptv.top/upload/REALITY-KINGS-TV-LOGO.png" group-title="General",Reality Kings TV
 http://88.212.7.11/live/test_realitykings_sd_hevc/playlist.m3u8
+#EXTINF:-1 tvg-id="CARAC.1.ch" tvg-name="CARAC 1" tvg-logo="https://i.imgur.com/TSc35U6.png" group-title="Entertainment",CARAC 1
+https://edge13.vedge.infomaniak.com/livecast/ik:event/manifest.m3u8
+#EXTINF:-1 tvg-id="CARAC.5.ch" tvg-name="CARAC 5" tvg-logo="https://i.imgur.com/giDfku4.png" group-title="Entertainment",CARAC 5
+https://lfmmd.vedge.infomaniak.com/livecast/ik:carac5/manifest.m3u8
 #EXTINF:-1 tvg-id="DMF.de" tvg-name="DMF" tvg-logo="https://i.imgur.com/sJaBU7X.jpeg" group-title="Music",DMF
 https://d-m-f.iptv-playoutcenter.de/dmf/dmf1/playlist.m3u8
 #EXTINF:-1 tvg-id="Music.Box.Sexy.cz" tvg-name="Music Box Sexy" tvg-logo="https://musicboxsexy.com/music_box_sexy_logo.png" group-title="Music",Music Box Sexy

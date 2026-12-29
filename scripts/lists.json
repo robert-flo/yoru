@@ -38,7 +38,9 @@
         "\\bleo ?tv\\b",
         "\\berox\\b",
         "\\bdesire\\b",
-        "^dmf\\b"
+        "^dmf\\b",
+        "^carac ?1\\b",
+        "^carac ?5\\b"
       ],
       "keep_name_exceptions": [
         "adult ?swim",
@@ -91,7 +93,9 @@
         "\\bleo ?tv\\b",
         "\\berox\\b",
         "\\bdesire\\b",
-        "^dmf\\b"
+        "^dmf\\b",
+        "^carac ?1\\b",
+        "^carac ?5\\b"
       ],
       "keep_name_exceptions": [
         "adult ?swim",
