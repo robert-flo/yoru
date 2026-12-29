@@ -57,3 +57,59 @@ jobs:
           fi
           git commit -m "mirror upstream $(date -u +%Y-%m-%dT%H:%M:%SZ)"
           git push -u origin upstream
+
+  # La rama personal se genera sola, pero su materia prima (las listas base)
+  # tiene que seguir a upstream o se queda congelada para siempre. Solo se
+  # traen los .m3u8: el EPG de personal lo reconstruye 'Refresh EPG' desde
+  # epg_sources.json, y copiarlo aqui haria que ambos workflows se pisaran.
+  sync-base:
+    needs: mirror
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: personal
+
+      - name: Traer listas base a personal
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          base="https://raw.githubusercontent.com/linuxmobile/yoru/main"
+          cambiado=0
+          for f in curated.m3u8 curated_no_epg.m3u8; do
+            if curl -fsSL "$base/$f" -o "$f.nuevo" && [ -s "$f.nuevo" ]; then
+              if cmp -s "$f" "$f.nuevo"; then
+                echo "$f: sin cambios"
+                rm -f "$f.nuevo"
+              else
+                mv "$f.nuevo" "$f"
+                echo "$f: actualizado desde upstream"
+                cambiado=1
+              fi
+            else
+              echo "AVISO: no se pudo descargar $f"
+              rm -f "$f.nuevo"
+            fi
+          done
+
+          if [ "$cambiado" -eq 0 ] || git diff --quiet; then
+            echo "Listas base al dia"
+            exit 0
+          fi
+
+          git add curated.m3u8 curated_no_epg.m3u8
+          git commit -m "sync base desde upstream $(date -u +%Y-%m-%d)"
+          for intento in 1 2 3; do
+            if git push origin HEAD:personal; then
+              echo "Base sincronizada en personal"
+              exit 0
+            fi
+            echo "push rechazado, reintento $intento"
+            git pull --rebase origin personal
+          done
+          echo "ERROR: no se pudo empujar la base a personal"
+          exit 1
