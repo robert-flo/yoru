@@ -1,4 +1,4 @@
-#EXTM3U x-tvg-url="https://raw.githubusercontent.com/robert-flo/yoru/personal/my_sin_adultos_epg.xml.gz" url-tvg="https://raw.githubusercontent.com/robert-flo/yoru/personal/my_sin_adultos_epg.xml.gz" tvg-url="https://raw.githubusercontent.com/robert-flo/yoru/personal/my_sin_adultos_epg.xml.gz"
+#EXTM3U x-tvg-url="https://raw.githubusercontent.com/robert-flo/yoru/personal/my_general_epg.xml.gz" url-tvg="https://raw.githubusercontent.com/robert-flo/yoru/personal/my_general_epg.xml.gz" tvg-url="https://raw.githubusercontent.com/robert-flo/yoru/personal/my_general_epg.xml.gz"
 #EXTINF:-1 tvg-id="26.TV.HD..uy" tvg-name="26 TV HD" tvg-logo="http://resources.nuevosiglo.com.uy/reportv/img/senales/2433.svg" group-title="General",26 TV HD
 http://138.59.227.20:8000/play/a05x/index.m3u8
 #EXTINF:-1 tvg-id="5.uk" tvg-name="5" tvg-logo="https://github.com/K-yzu/Logos/blob/main/TV:UK/5USA.png?raw=true" group-title="General",5
